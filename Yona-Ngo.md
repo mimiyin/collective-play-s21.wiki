@@ -1,1 +1,0 @@
-Yona Ngo, ["Don't Say the Word COVID Anymore"](https://glitch.com/edit/#!/say-covid-project)

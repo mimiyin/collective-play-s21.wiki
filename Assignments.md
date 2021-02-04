@@ -14,3 +14,4 @@
    * Shin Komiya [music-visualizer-shin](https://glitch.com/edit/#!/music-visualizer-shin)
    * Vivien Kong, [flying-test](https://glitch.com/edit/#!/flying-test)
    * ِAhmed, [bouncebaa](https://glitch.com/edit/#!/my-first-glitchahmed)
+   * Kariina, [fishing-game](https://glitch.com/edit/#!/fishing-game)

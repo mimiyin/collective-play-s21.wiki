@@ -7,4 +7,4 @@
    * Saira Puri [pixels-week1](https://glitch.com/edit/#!/pixels-week1)
    * Sara Ro, [rare-second-serveroo](https://glitch.com/edit/#!/rare-second-serveroo)
    * Sarah Koh, [particle-flow-code](https://glitch.com/edit/#!/particle-flow-code)
-* anh, [week-1](https://glitch.com/edit/#!/feb03-cp)
+* anh, [a-maze-me-with-wasif](https://glitch.com/edit/#!/feb03-cp)

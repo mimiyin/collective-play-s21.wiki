@@ -17,6 +17,7 @@
    * Kariina, [fishing-game](https://glitch.com/edit/#!/fishing-game)
    * Young, [pixel-play](https://glitch.com/edit/#!/cp-001)
    * Timmy, [Hand classification model](https://glitch.com/edit/#!/collective) [Live Code](https://collective.glitch.me/public/)
+   * Themis, [Hand Exploration]()
 
 
 

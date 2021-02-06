@@ -17,7 +17,7 @@
    * Kariina, [fishing-game](https://glitch.com/edit/#!/fishing-game)
    * Young, [pixel-play](https://glitch.com/edit/#!/cp-001)
 
-   * Echo Tang, [Jumpy Frog](https://glitch.com/edit/#!/jumpy-jumpy-frog)
+   * Echo Tang, [Jumpity Froggy](https://glitch.com/edit/#!/jumpity-froggy)
    * Timmy, [Hand classification model](https://glitch.com/edit/#!/collective) [Live Code](https://collective.glitch.me/public/)
    * Themis, [Hand Exploration](https://glitch.com/edit/#!/p5-server-themis?path=public%2Findex.html%3A32%3A36)
 

@@ -21,6 +21,6 @@
    * Timmy, [Hand classification model](https://glitch.com/edit/#!/collective) [Live Code](https://collective.glitch.me/public/)
    * Themis, [Hand Exploration](https://glitch.com/edit/#!/p5-server-themis?path=public%2Findex.html%3A32%3A36)
 *  Iris Chen, [Fireflies](https://glitch.com/edit/#!/fireflies-by-the-lake)
-
+   * David Leyva, [COVID World Map](https://glitch.com/edit/#!/covid-world-map)
 
 

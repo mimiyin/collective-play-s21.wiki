@@ -1,1 +1,0 @@
-Maddie Gold -- https://glitch.com/edit/#!/bus8?path=public%2Findex.html%3A16%3A0

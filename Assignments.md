@@ -15,7 +15,7 @@
    * Vivien Kong, [flying-test](https://glitch.com/edit/#!/flying-test)
    * ِAhmed, [bouncebaa](https://glitch.com/edit/#!/my-first-glitchahmed)
    * Kariina, [fishing-game](https://glitch.com/edit/#!/fishing-game)
-   * Young, [pixel-play](https://glitch.com/edit/#!/cp-001)
+   * Young, [pixel-play](https://glitch.com/edit/#!/butterfly11?path=public%2Fscript.js%3A5%3A24)
 
    * Echo Tang, [Jumpity Froggy](https://glitch.com/edit/#!/jumpity-froggy)
    * Timmy, [Hand classification model](https://glitch.com/edit/#!/collective) [Live Code](https://collective.glitch.me/public/)

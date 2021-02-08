@@ -3,6 +3,8 @@
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.
+
+## Section 001
    * LIU ENTUNG, [snowy-day-in-glitch](https://glitch.com/edit/#!/snowy-day-in-glitch)
    * Yona Ngo, ["Don't Say the Word COVID Anymore"](https://glitch.com/edit/#!/say-covid-project)
    * Angelo Tiu, [cool-guy-project](https://glitch.com/edit/#!/cool-guy-project-?path=style.css%3A1%3A0)
@@ -15,14 +17,15 @@
    * Vivien Kong, [flying-test](https://glitch.com/edit/#!/flying-test)
    * ِAhmed, [bouncebaa](https://glitch.com/edit/#!/my-first-glitchahmed)
    * Kariina, [fishing-game](https://glitch.com/edit/#!/fishing-game)
-   * Young, [pixel-play](https://glitch.com/edit/#!/butterfly11?path=public%2Fscript.js%3A5%3A24)
+   * Young, [pixel-play](https://glitch.com/edit/#!/cp-001?path=server.js%3A1%3A0)
 
+## Section 002
    * Echo Tang, [Jumpity Froggy](https://glitch.com/edit/#!/jumpity-froggy)
    * Timmy, [Hand classification model](https://glitch.com/edit/#!/collective) [Live Code](https://collective.glitch.me/public/)
    * Themis, [Hand Exploration](https://glitch.com/edit/#!/p5-server-themis?path=public%2Findex.html%3A32%3A36)
-*  Iris Chen, [Fireflies](https://glitch.com/edit/#!/fireflies-by-the-lake)
-* David Leyva, [COVID World Map](https://glitch.com/edit/#!/covid-world-map)
-* Matthew Li, [WEBCAM 3D SLIDERS 2](https://glitch.com/edit/#!/webcam-sliders?path=server.js%3A11%3A33)
-* Qashka Rulino, [Funee Monkey](https://glitch.com/edit/#!/monkey-proj-server)
-* Maddie Gold, [butterfly11](https://glitch.com/edit/#!/butterfly11?path=public%2Fscript.js%3A5%3A24)
+   *  Iris Chen, [Fireflies](https://glitch.com/edit/#!/fireflies-by-the-lake)
+   * David Leyva, [COVID World Map](https://glitch.com/edit/#!/covid-world-map)
+   * Matthew Li, [WEBCAM 3D SLIDERS 2](https://glitch.com/edit/#!/webcam-sliders?path=server.js%3A11%3A33)
+   * Qashka Rulino, [Funee Monkey](https://glitch.com/edit/#!/monkey-proj-server)
+   * Maddie Gold, [butterfly11](https://glitch.com/edit/#!/butterfly11?path=public%2Fscript.js%3A5%3A24)
 

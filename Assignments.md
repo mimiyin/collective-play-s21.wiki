@@ -30,3 +30,5 @@
    * Maddie Gold, [butterfly11](https://glitch.com/edit/#!/butterfly11?path=public%2Fscript.js%3A5%3A24)
    * Lenin Compres, [Photonic Chimes](https://glitch.com/edit/#!/photonic-chimes)
    * Sam Heckle, [Parallax Exploration](https://glitch.com/edit/#!/p5-server-import)
+   * Eamon, [DVD Angles](https://glitch.com/edit/#!/dvd-angles)
+

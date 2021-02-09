@@ -28,4 +28,4 @@
    * Matthew Li, [WEBCAM 3D SLIDERS 2](https://glitch.com/edit/#!/webcam-sliders?path=server.js%3A11%3A33)
    * Qashka Rulino, [Funee Monkey](https://glitch.com/edit/#!/monkey-proj-server)
    * Maddie Gold, [butterfly11](https://glitch.com/edit/#!/butterfly11?path=public%2Fscript.js%3A5%3A24)
-
+   * Lenin Compres, [Photonic Chimes](https://glitch.com/edit/#!/photonic-chimes)

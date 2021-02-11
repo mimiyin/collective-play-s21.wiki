@@ -8,6 +8,8 @@
   * Kariina, []()|[Sentimental Skies](https://glitch.com/edit/#!/sentimental-skies?path=public%2Fsketch.js%3A63%3A22) | [diagram]()
   * Sarah Koh, [Ice Cream,](https://drive.google.com/file/d/19NTyubgO96XB1EbzWV6RvV7SKU5PEXc-/view?usp=sharing)
   * LIU ENTUNG, [The Absurd Thing && diagram](https://mini84928.wixsite.com/mysite/post/absurd-events-and-sockets-cp-w1) | [the-malcommunication-painting](https://glitch.com/edit/#!/the-malcommunication-painting)
+  * Vivien Kong, [Absurd](http://wp.nyu.edu/kongfusion/something-absurd/) | [Sky Chat] (https://glitch.com/edit/#!/cloud-chat) | [Diagram] (https://drive.google.com/file/d/1wyCokkTHClJZRU4EUNub1fiPVx7SrpVB/view?usp=sharing)
+
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.

@@ -5,6 +5,8 @@
    * Yona Ngo, [Setting to many to-dos](https://yonaymoris.github.io/itp/collective-play-2-10-2021/) | [Easy Chat with Weird IDs](https://glitch.com/edit/#!/sockets-that-i-dont-understand) | [Diagrams!](https://yonaymoris.github.io/itp/collective-play-2-10-2021/)
    * Qashka Rulino, [Sushi Sauce](https://docs.google.com/document/d/1-8GRh4MRCp95yLQZQKrXCmQgSKidBuVn3qX13HJu3s0/edit) | 
   * anh, [Broken door handle](https://www.notion.so/Week-2-Hello-Sockets-00c3e916b16843eab3f0b7bc4776894b/) | [Build a Rothko](https://glitch.com/edit/#!/feb08-socket) | [Diagram]
+  *Kariina, []()|[Sentimental Skies](https://glitch.com/edit/#!/sentimental-skies?path=public%2Fsketch.js%3A63%3A22) | [diagram]()
+
 
 
 # Week 1: Hello Web Server, Hello Glitch.com

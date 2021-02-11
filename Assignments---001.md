@@ -4,6 +4,7 @@
    * Shin Komiya, [Retweeting](https://www.notion.so/shin538/Collective-Play-15a0547aaedd47be93d00ca83998596b) | [Music Visualizer](https://github.com/kurohune538/Audio-visualizer) | [diagram](https://drive.google.com/file/d/1wG6_fi265FcmIKTzmhzUG0RmvX4Fms6I/view?usp=sharing)
    * Yona Ngo, [Setting to many to-dos](https://yonaymoris.github.io/itp/collective-play-2-10-2021/) | [Easy Chat with Weird IDs](https://glitch.com/edit/#!/sockets-that-i-dont-understand) | [Diagrams!](https://yonaymoris.github.io/itp/collective-play-2-10-2021/)
    * Qashka Rulino, [Sushi Sauce](https://docs.google.com/document/d/1-8GRh4MRCp95yLQZQKrXCmQgSKidBuVn3qX13HJu3s0/edit) | 
+  * anh, [Broken door handle](https://www.notion.so/Week-2-Hello-Sockets-00c3e916b16843eab3f0b7bc4776894b/) | [Build a Rothko](https://glitch.com/edit/#!/feb08-socket) | [Diagram]
 
 
 # Week 1: Hello Web Server, Hello Glitch.com

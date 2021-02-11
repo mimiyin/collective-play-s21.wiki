@@ -2,6 +2,8 @@
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)
    * Matthew Li, [street photography](https://drive.google.com/file/d/1RiVmZGq6d46EYvaQliCDarrOi5zdXS_Q/view?usp=sharing) | [click to float](https://glitch.com/edit/#!/click-to-float?path=public%2Fsketch.js%3A47%3A18) | [diagram](https://drive.google.com/file/d/1piB9KV2yjrMSB6z9N6rdw-7ipt0GJ2tH/view?usp=sharing)
    * Shin Komiya, [Retweeting](https://www.notion.so/shin538/Collective-Play-15a0547aaedd47be93d00ca83998596b) | [Music Visualizer](https://github.com/kurohune538/Audio-visualizer) | [diagram](https://drive.google.com/file/d/1wG6_fi265FcmIKTzmhzUG0RmvX4Fms6I/view?usp=sharing)
+   * Yona Ngo, [Setting to many to-dos](https://yonaymoris.github.io/itp/collective-play-2-10-2021/) | [Easy Chat with Weird IDs](https://glitch.com/edit/#!/sockets-that-i-dont-understand) | [Diagrams!](https://yonaymoris.github.io/itp/collective-play-2-10-2021/)
+
 
 
 # Week 1: Hello Web Server, Hello Glitch.com

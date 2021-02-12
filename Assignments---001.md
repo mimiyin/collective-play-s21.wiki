@@ -1,3 +1,10 @@
+# Week 3: Hello Users
+### Mini-Assignment: Drawing with the Phone
+   * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
+
+### Draft of your Collective Collision
+   * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)
+
 # Week 2: Hello Sockets
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)
    * Matthew Li, [street photography](https://drive.google.com/file/d/1RiVmZGq6d46EYvaQliCDarrOi5zdXS_Q/view?usp=sharing) | [click to float](https://glitch.com/edit/#!/click-to-float?path=public%2Fsketch.js%3A47%3A18) | [diagram](https://drive.google.com/file/d/1piB9KV2yjrMSB6z9N6rdw-7ipt0GJ2tH/view?usp=sharing)

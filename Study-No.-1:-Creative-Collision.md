@@ -11,9 +11,10 @@ The majority of the interaction should be about the "people in the room." In oth
 
 ### Questions to consider...
    * To what extent is physical present a thing?
-   * How much pressure is there to "speak", to actively contribute.
+   * How much pressure is there to "speak", to actively contribute, to lead?
+   * How much pressure is there to "follow"?
    * How private is the interaction?
    * How easy is it to break the rules? How much pressure is there to break the rules?
-   * To what extent is there something other than humans (myself or other people) to focus on?
-   * Does the group end up somewhere they couldn't have on their own? 
+   * To what extent is there something other than humans (I, you, we) to focus on?
+   * Does the group end up somewhere they couldn't have gotten to on their own? 
 

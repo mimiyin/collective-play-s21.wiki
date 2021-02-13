@@ -13,7 +13,7 @@
    * Qashka Rulino, [Sushi Sauce](https://docs.google.com/document/d/1-8GRh4MRCp95yLQZQKrXCmQgSKidBuVn3qX13HJu3s0/edit) | 
   * anh, [door](https://www.notion.so/Week-2-Hello-Sockets-00c3e916b16843eab3f0b7bc4776894b/) | [Build a Rothko](https://glitch.com/edit/#!/feb08-socket)
   * Kariina, [Absurd](https://www.notion.so/02-11-fc017d1583804a8098b57c0319561532)|[Sentimental Skies](https://glitch.com/edit/#!/sentimental-skies?path=public%2Fsketch.js%3A63%3A22) | [diagram](https://www.notion.so/02-11-fc017d1583804a8098b57c0319561532)
-  * Sarah Koh, [Ice Cream,](https://drive.google.com/file/d/19NTyubgO96XB1EbzWV6RvV7SKU5PEXc-/view?usp=sharing)
+  * Sarah Koh, [Ice Cream](https://drive.google.com/file/d/19NTyubgO96XB1EbzWV6RvV7SKU5PEXc-/view?usp=sharing) | [Rainbow Rectangles](https://glitch.com/edit/#!/flying-birds-colour) |
   * LIU ENTUNG, [The Absurd Thing && diagram](https://mini84928.wixsite.com/mysite/post/absurd-events-and-sockets-cp-w1) | [the-malcommunication-painting](https://glitch.com/edit/#!/the-malcommunication-painting)
   * Vivien Kong, [Absurd](http://wp.nyu.edu/kongfusion/something-absurd/) | [Sky Chat](https://glitch.com/edit/#!/cloud-chat) | [Diagram](https://drive.google.com/file/d/1wyCokkTHClJZRU4EUNub1fiPVx7SrpVB/view?usp=sharing)
   * Ahmed, [Absurd](https://docs.google.com/document/d/1127-CDVwPKuV-KaOOpiLpPGnl-L8Qkaaxybvm_KDKB8/edit?usp=sharing)|[change ball color](https://glitch.com/edit/#!/change-ball-r)

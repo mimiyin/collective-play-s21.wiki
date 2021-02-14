@@ -1,6 +1,6 @@
 # Week 2: Hello Sockets
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)
-   * Timmy Zhou, [Absurdity](https://docs.google.com/document/d/1caI9n8vbLQyUubIbtyA_QCvnbp5vPQE5viVxHxGeI1I/edit) | 
+   * Timmy Zhou, [Absurdity](https://docs.google.com/document/d/1caI9n8vbLQyUubIbtyA_QCvnbp5vPQE5viVxHxGeI1I/edit) | [WebSocket ](https://glitch.com/edit/#!/websocket-1) | [Map](https://imgur.com/a/WgjxMjV)
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.

@@ -2,7 +2,7 @@
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)
 
    * Timmy Zhou, [Absurdity](https://docs.google.com/document/d/1caI9n8vbLQyUubIbtyA_QCvnbp5vPQE5viVxHxGeI1I/edit) | [WebSocket ](https://glitch.com/edit/#!/websocket-1) | [Map](https://imgur.com/a/WgjxMjV)
-   * Young, [Everyday](https://www.notion.so/Blog-Post-1-7731cd9132b54a5bb2e6b2029d4e998b) | [share the touch](https://glitch.com/edit/#!/cp-002socket?path=public%2Fsketch.js%3A3%3A10) | [diagram of your code](https://www.notion.so/socket-communication-diagram-bc350bc406e840938e7d7095c0578686)
+   * Young, [Everyday](https://www.notion.so/Blog-Post-1-7731cd9132b54a5bb2e6b2029d4e998b) | [share the touch](https://glitch.com/edit/#!/cp-002socket?path=public%2Fsketch.js%3A3%3A10) | [diagram](https://yumminny.com/cp-02)
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.

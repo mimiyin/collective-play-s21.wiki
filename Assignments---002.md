@@ -1,1 +1,0 @@
-* Themis, [The Absurd Thing I do...](https://medium.com/collective-play/shared-canvas-and-the-absurd-827f03bafd12) | [Shared drawing canvas](https://cp-assignment-2-4.glitch.me/) | [Diagram](https://docs.google.com/presentation/d/1S6rnagiXTRd40OKVemN4xZwDovcgzm2WijVFeVYFGpw/edit?usp=sharing)

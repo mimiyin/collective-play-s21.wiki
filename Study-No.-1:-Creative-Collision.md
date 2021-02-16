@@ -5,7 +5,7 @@ The majority of the interaction should be about the "people in the room." In oth
 ### Deliverables
    * Write a script of the instructions you will give everyone.
       * What rules are explicit? What rules are implied?
-   * Think through how you would like to arrange people in the room. e.g. Standing, sitting, facing, tables, chairs, etc. Diagram it.
+   * Think through how you would like to arrange people "in the room." e.g. Standing, sitting, facing, tables, chairs, etc. Diagram it.
    * Link to the code on glitch.com
    * Diagram the client - server communications. Include event names and data structures.
 
@@ -13,8 +13,9 @@ The majority of the interaction should be about the "people in the room." In oth
    * To what extent is physical presence a thing?
    * How much pressure is there to "speak", to actively contribute, to lead?
    * How much pressure is there to "follow"?
+   * What is shared? What is kept?
    * How private is the interaction?
-   * How easy is it to break the rules? How much pressure is there to break the rules?
+   * To what extent are you invited to break the rules?
    * To what extent is there something other than humans (I, you, we) to focus on?
    * Does the group end up somewhere they couldn't have gotten to on their own? 
 

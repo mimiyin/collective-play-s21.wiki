@@ -7,6 +7,7 @@
 * Iris Chen, [Absurd Sauce](https://drive.google.com/file/d/18CUOcW4rs3dU9UvphKli7ypX2hB7OAnj/view?usp=sharing)|[Firefly Room](https://glitch.com/edit/#!/firefly-room)|[Diagram](https://drive.google.com/file/d/1U_FqSr-dFeez9S5h324u790xHv_UyqLn/view?usp=sharing)
 * Wanting Mao, [Absurd Thing I Do](https://docs.google.com/document/d/1dqvj7vTDIgFPce6fnJM-aTxl3LjjiND828O5WoWT_j8/edit?usp=sharing) | [gifmessaging](https://glitch.com/edit/#!/gifmessaging) | [Diagram](https://drive.google.com/file/d/1s830ZK5KPc0CThDwm5T3fkt5t0j6fwK5/view?usp=sharing)
 * Sam Heckle [Absurd](http://samheckle.com/blog/collective-play/assignment-1/) | [Glitch](https://glitch.com/edit/#!/feather-wary-mice) | [Diagram](https://glitch.com/edit/#!/feather-wary-mice)
+* Themis, [The Absurd Thing I do...](https://medium.com/collective-play/shared-canvas-and-the-absurd-827f03bafd12) | [Shared Canvas](https://cp-assignment-2-4.glitch.me/) | [Diagram](https://docs.google.com/presentation/d/1S6rnagiXTRd40OKVemN4xZwDovcgzm2WijVFeVYFGpw/edit#slide=id.p)
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.

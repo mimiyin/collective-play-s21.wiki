@@ -10,7 +10,7 @@ The majority of the interaction should be about the "people in the room." In oth
    * Diagram the client - server communications. Include event names and data structures.
 
 ### Questions to consider...
-   * To what extent is physical present a thing?
+   * To what extent is physical presence a thing?
    * How much pressure is there to "speak", to actively contribute, to lead?
    * How much pressure is there to "follow"?
    * How private is the interaction?

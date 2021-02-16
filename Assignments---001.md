@@ -17,6 +17,7 @@
   * LIU ENTUNG, [The Absurd Thing && diagram](https://mini84928.wixsite.com/mysite/post/absurd-events-and-sockets-cp-w1) | [the-malcommunication-painting](https://glitch.com/edit/#!/the-malcommunication-painting)
   * Vivien Kong, [Absurd](http://wp.nyu.edu/kongfusion/something-absurd/) | [Sky Chat](https://glitch.com/edit/#!/cloud-chat) | [Diagram](https://drive.google.com/file/d/1wyCokkTHClJZRU4EUNub1fiPVx7SrpVB/view?usp=sharing)
   * Ahmed, [Absurd](https://docs.google.com/document/d/1127-CDVwPKuV-KaOOpiLpPGnl-L8Qkaaxybvm_KDKB8/edit?usp=sharing)|[change ball color](https://glitch.com/edit/#!/change-ball-r)
+  * Lucy Liang, [Absurd](https://docs.google.com/document/d/1ZtFglGLT7Uubscms7H57Qh8Cm_a1Vt850xMQWLwjeBE/edit?usp=sharing)|[cross ball] (https://glitch.com/edit/#!/colorful-balls-socket)| [diagram](https://docs.google.com/document/d/1Lhg-uf1P1EXC83WQawAjTXKyr4L66kmIu_OQW6Es2x4/edit?usp=sharing)
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.

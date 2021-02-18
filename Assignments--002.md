@@ -1,6 +1,6 @@
 # Week 2: Hello Sockets
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)
-   * Maddie Gold,[absurd](https://docs.google.com/document/d/1zdM61cDXJw-egOxz5h1k3Ojgkbd7Jy3HsSHCy1y2EfU/edit?usp=sharing)|
+   * Maddie Gold,[absurd](https://docs.google.com/document/d/1zdM61cDXJw-egOxz5h1k3Ojgkbd7Jy3HsSHCy1y2EfU/edit?usp=sharing)|[websocket](https://glitch.com/edit/#!/socket-pipes?path=public%2Fscript.js%3A27%3A19)|[diagram]
    * Timmy Zhou, [Absurdity](https://docs.google.com/document/d/1caI9n8vbLQyUubIbtyA_QCvnbp5vPQE5viVxHxGeI1I/edit) | [WebSocket ](https://glitch.com/edit/#!/websocket-1) | [Map](https://imgur.com/a/WgjxMjV)
    * Young, [Everyday](https://www.notion.so/Blog-Post-1-7731cd9132b54a5bb2e6b2029d4e998b) | [share the touch](https://glitch.com/edit/#!/cp-002socket?path=public%2Fsketch.js%3A3%3A10) | [diagram](https://yumminny.com/cp-02)
     *Sasha Roberts, [absurd] (https://docs.google.com/document/d/1caI9n8vbLQyUubIbtyA_QCvnbp5vPQE5viVxHxGeI1I/edit)| [drawing app] (glitch.com/edit/#!/woolen-aquatic-silk?path=server.js%3A52%3A31) | [draw up] (https://docs.google.com/document/d/1qTPh2W27h__vzZqvnDo9beMHcC2qcC0UdtQeKiMexuE/edit)

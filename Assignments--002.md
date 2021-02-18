@@ -18,7 +18,7 @@
    * Themis, [Hand Exploration](https://glitch.com/edit/#!/p5-server-themis?path=public%2Findex.html%3A32%3A36)
    * Iris Chen, [Fireflies](https://glitch.com/edit/#!/fireflies-by-the-lake)
    * David Leyva, [COVID World Map](https://glitch.com/edit/#!/covid-world-map)
-   * Maddie Gold, [butterfly11](https://glitch.com/edit/#!/butterfly11?path=public%2Fscript.js%3A5%3A24)
+   * Maddie Gold, [butterfly11](https://glitch.com/edit/#!/port-p5?path=public%2Findex.html%3A14%3A0)
    * Lenin Compres, [Photonic Chimes](https://glitch.com/edit/#!/photonic-chimes)
    * Sam Heckle, [Parallax Exploration](https://glitch.com/edit/#!/p5-server-import)
    * Eamon, [DVD Angles](https://glitch.com/edit/#!/dvd-angles)

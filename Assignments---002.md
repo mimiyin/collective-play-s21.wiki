@@ -1,1 +1,1 @@
-* Timmy 
+* Timmy [Draw Code](https://glitch.com/edit/#!/periodic-elderly-dollar) [Diagram](https://imgur.com/I88DqYE)[Screenshot 1](https://imgur.com/38LEt6Z) [Screenshot 2](https://imgur.com/pmeyz3S)

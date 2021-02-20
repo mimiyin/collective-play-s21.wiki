@@ -1,3 +1,12 @@
+# Week 3: Hello Users
+### Mini-Assignment: Drawing with the Phone
+   * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
+   * Iris, [Dots & Lines](https://glitch.com/edit/#!/dots-and-lines) | [Diagram](https://drive.google.com/file/d/1Ad71AqGkauvuWNC-2IebqxCi5LVf9o-7/view?usp=sharing)
+
+
+### Draft of your Collective Collision
+   * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)
+
 # Week 2: Hello Sockets
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)
    * Maddie Gold,[absurd](https://docs.google.com/document/d/1zdM61cDXJw-egOxz5h1k3Ojgkbd7Jy3HsSHCy1y2EfU/edit?usp=sharing)|[websocket](https://glitch.com/edit/#!/socket-pipes?path=public%2Fscript.js%3A27%3A19)|[diagram](https://docs.google.com/document/d/1s5CDpGvGFbQ-wCwOdlZbjMMBShUVU-PZf9D0FFpS72w/edit?usp=sharing)

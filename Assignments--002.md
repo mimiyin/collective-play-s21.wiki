@@ -6,6 +6,7 @@
    * Iris, [Dots & Lines](https://glitch.com/edit/#!/dots-and-lines) | [Diagram](https://drive.google.com/file/d/1Ad71AqGkauvuWNC-2IebqxCi5LVf9o-7/view?usp=sharing)
 * Wanting, [phonerotationdrawing](https://glitch.com/edit/#!/phonerotationdrawing) | [Diagram](https://drive.google.com/file/d/1Iz1ld2GAfV6LU4ejtuPW0cqTkcFyTl3R/view?usp=sharing)
 * David Leyva, [My First Drawing App](https://glitch.com/edit/#!/my-first-drawing-app) | [Diagram](https://drive.google.com/file/d/194Es_cfMk5nWq_hCzH9uaiwq8Ddr9UDE/view?usp=sharing)
+* Timmy [Draw Code](https://glitch.com/edit/#!/periodic-elderly-dollar) | [Diagram](https://imgur.com/I88DqYE) | [Screenshot 1](https://imgur.com/38LEt6Z) | [Screenshot 2](https://imgur.com/pmeyz3S)
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)

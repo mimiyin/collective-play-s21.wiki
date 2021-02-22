@@ -8,6 +8,7 @@
 * David Leyva, [My First Drawing App](https://glitch.com/edit/#!/my-first-drawing-app) | [Diagram](https://drive.google.com/file/d/194Es_cfMk5nWq_hCzH9uaiwq8Ddr9UDE/view?usp=sharing)
 * Timmy [Draw Code](https://glitch.com/edit/#!/periodic-elderly-dollar) | [Diagram](https://imgur.com/I88DqYE) | [Screenshot 1](https://imgur.com/38LEt6Z) | [Screenshot 2](https://imgur.com/pmeyz3S)
 * Echo,  [RunningOutOfNames](https://glitch.com/edit/#!/collectiveplay-03-echo?path=public%2Fsketch.js%3A6%3A0) |  Diagram
+* Themis, [Glitch 1](https://glitch.com/edit/#!/remix-class-ex-cp-w3?path=public%2Fsketch.js%3A1%3A0)[Glitch 2](https://glitch.com/edit/#!/cp-assignment-week-3?path=README.md%3A1%3A0) | [Diagram](https://docs.google.com/presentation/d/1CrWXEeNAm_Jeb-9VKurvkZNrGEs8B-2AJmDDcIHoKUo/edit?usp=sharing)
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)

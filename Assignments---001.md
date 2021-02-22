@@ -1,7 +1,7 @@
 # Week 3: Hello Users
 ### Mini-Assignment: Drawing with the Phone
    * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
-   * Echo,  [RunningOutOfNames](https://glitch.com/edit/#!/collectiveplay-03-echo?path=public%2Fsketch.js%3A6%3A0) |  Diagram
+   
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)

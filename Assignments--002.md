@@ -2,7 +2,7 @@
 ### Mini-Assignment: Drawing with the Phone
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
    * Maddie, [tiltdraw](https://glitch.com/edit/#!/phonetilt?path=public%2Fscript.js%3A56%3A19) | [diagram](https://docs.google.com/document/d/1kPLvL4N1N5KB5PZmvuvKWPW33jwsa0GbERVpoT_Y4q4/edit?usp=sharing)
-   * Angela, [phone-draw-an](https://glitch.com/edit/#!/phone-draw-an) | [Diagram] (https://drive.google.com/file/d/10wxceWC31GtKQZ-fqcZA7IlIOXrM0w-K/view?usp=sharing)
+   * Angela, [phone-draw-an](https://glitch.com/edit/#!/phone-draw-an) | [Diagram](https://drive.google.com/file/d/10wxceWC31GtKQZ-fqcZA7IlIOXrM0w-K/view?usp=sharing)
    * Iris, [Dots & Lines](https://glitch.com/edit/#!/dots-and-lines) | [Diagram](https://drive.google.com/file/d/1Ad71AqGkauvuWNC-2IebqxCi5LVf9o-7/view?usp=sharing)
 * Wanting, [phonerotationdrawing](https://glitch.com/edit/#!/phonerotationdrawing) | [Diagram](https://drive.google.com/file/d/1Iz1ld2GAfV6LU4ejtuPW0cqTkcFyTl3R/view?usp=sharing)
 * David Leyva, [My First Drawing App](https://glitch.com/edit/#!/my-first-drawing-app) | [Diagram](https://drive.google.com/file/d/194Es_cfMk5nWq_hCzH9uaiwq8Ddr9UDE/view?usp=sharing)

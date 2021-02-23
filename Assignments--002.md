@@ -10,6 +10,7 @@
 * Echo,  [RunningOutOfNames](https://glitch.com/edit/#!/collectiveplay-03-echo?path=public%2Fsketch.js%3A6%3A0) |  Diagram
 * Themis, [Glitch1](https://glitch.com/edit/#!/remix-class-ex-cp-w3?path=public%2Fsketch.js%3A1%3A0), [Glitch2](https://glitch.com/edit/#!/cp-assignment-week-3?path=README.md%3A1%3A0) | [Diagram](https://docs.google.com/presentation/d/1CrWXEeNAm_Jeb-9VKurvkZNrGEs8B-2AJmDDcIHoKUo/edit?usp=sharing)
 * Lenin, [Collective Drawing](https://glitch.com/edit/#!/adaptive-panoramic-thursday?path=public%2Fscript.js%3A46%3A1) | 
+* Sam [brushing the tilt](https://glitch.com/edit/#!/fog-better-club) | [Diagram]
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)

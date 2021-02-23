@@ -7,7 +7,9 @@ The majority of the interaction should be about the "people in the room." In oth
 ### Deliverables
    * Write a script of the instructions you will give everyone.
       * What rules are explicit? What rules are implied?
-   * Think through how you would like to arrange people "in the room." e.g. Standing, sitting, facing, tables, chairs, etc. Diagram it.
+   * Think through how you would like to arrange people "in the room." 
+      * How are people arranged physically? Standing, sitting, facing, tables, chairs, etc. Diagram it.
+      * If online... Breakout rooms? Cameras on? Muted? What features are enabled / disabled?
    * Link to the code on glitch.com
    * Diagram the client - server communications. Include event names and data structures.
 

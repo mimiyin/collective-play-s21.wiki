@@ -17,6 +17,7 @@
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)
    * Iris, Eamon, John, Wanting, [dontsaytheworddemo](https://glitch.com/edit/#!/dontsaytheworddemo) | [Instructions](https://docs.google.com/document/d/1enPU2PJd9Ss5GqSxN3F3EbFioyiQL_w4_3ggZUSQYKU/edit?usp=sharing) | [Diagram](https://drive.google.com/file/d/1fD52ra1zS-RN6YEALaUAn-EkTyxId3V9/view?usp=sharing) | [Room Diagram](https://photos.app.goo.gl/cSpx3ipHbeQ36f1A8)
 * Sam, Echo, Timmy [Shakes A Pear](https://glitch.com/edit/#!/peppered-humane-border) | [Rules](https://docs.google.com/document/d/1doJ9gC_guDkQXNSLSm3iQiuSoFvt9tmaLSj60Q3spCc/edit?usp=sharing)
+* Themis, Maddie, David [Sketch on glitch.com](https://glitch.com/edit/#!/creative-collision-cp-group-4?path=public%2Findex.html%3A1%3A0) | [Link to Instructions](https://docs.google.com/presentation/d/17Pzwqm1pNlpSZSyRQuXyVS7_OsU6bWsQnaGAfCbqMQQ/edit#slide=id.gbecb415e5c_2_15)
 
 
 # Week 2: Hello Sockets

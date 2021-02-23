@@ -17,7 +17,7 @@
   * Sarah Koh, [Ice Cream](https://drive.google.com/file/d/19NTyubgO96XB1EbzWV6RvV7SKU5PEXc-/view?usp=sharing) | [Rainbow Rectangles](https://glitch.com/edit/#!/flying-birds-colour) | [Diagram!](https://drive.google.com/file/d/1NaaYqmBzbLb9PEqmS83TEk3UNQylqL9B/view?usp=sharing)
   * LIU ENTUNG, [The Absurd Thing && diagram](https://mini84928.wixsite.com/mysite/post/absurd-events-and-sockets-cp-w1) | [the-malcommunication-painting](https://glitch.com/edit/#!/the-malcommunication-painting)
   * Vivien Kong, [Absurd](http://wp.nyu.edu/kongfusion/something-absurd/) | [Sky Chat](https://glitch.com/edit/#!/cloud-chat) | [Diagram](https://drive.google.com/file/d/1wyCokkTHClJZRU4EUNub1fiPVx7SrpVB/view?usp=sharing)
-  * Ahmed, [Absurd](https://docs.google.com/document/d/1127-CDVwPKuV-KaOOpiLpPGnl-L8Qkaaxybvm_KDKB8/edit?usp=sharing)|[change ball color](https://glitch.com/edit/#!/change-ball-r)
+  * Ahmed, [Absurd](https://docs.google.com/document/d/1127-CDVwPKuV-KaOOpiLpPGnl-L8Qkaaxybvm_KDKB8/edit?usp=sharing)|[ colored circle](https://glitch.com/edit/#!/week2procircle)
   * Lucy Liang, [Absurd](https://docs.google.com/document/d/1ZtFglGLT7Uubscms7H57Qh8Cm_a1Vt850xMQWLwjeBE/edit?usp=sharing)| [cross ball](https://glitch.com/edit/#!/colorful-balls-socket)| [diagram](https://docs.google.com/document/d/1Lhg-uf1P1EXC83WQawAjTXKyr4L66kmIu_OQW6Es2x4/edit?usp=sharing)
 * Sara, [Absurd + Diagram](https://wp.nyu.edu/sararo/category/sp21/collectiveplay/) | [My App Glitch ](https://glitch.com/edit/#!/wk2-my-app-info)
 

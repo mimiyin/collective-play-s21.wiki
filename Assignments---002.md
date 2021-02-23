@@ -1,1 +1,0 @@
-# Lenin Compres [Collective Drawing](https://glitch.com/edit/#!/adaptive-panoramic-thursday?path=public%2Fscript.js%3A46%3A1)

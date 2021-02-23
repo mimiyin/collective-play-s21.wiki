@@ -13,7 +13,7 @@
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)
-   * Iris, Eamon, John, Wanting, [dontsaytheworddemo](https://glitch.com/edit/#!/dontsaytheworddemo) | [Instructions](https://docs.google.com/document/d/1enPU2PJd9Ss5GqSxN3F3EbFioyiQL_w4_3ggZUSQYKU/edit?usp=sharing) | [Diagram]
+   * Iris, Eamon, John, Wanting, [dontsaytheworddemo](https://glitch.com/edit/#!/dontsaytheworddemo) | [Instructions](https://docs.google.com/document/d/1enPU2PJd9Ss5GqSxN3F3EbFioyiQL_w4_3ggZUSQYKU/edit?usp=sharing) | [Diagram] (https://drive.google.com/file/d/1fD52ra1zS-RN6YEALaUAn-EkTyxId3V9/view?usp=sharing)
 
 # Week 2: Hello Sockets
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)

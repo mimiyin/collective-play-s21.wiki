@@ -1,6 +1,7 @@
 # Week 3: Hello Users
 ### Mini-Assignment: Drawing with the Phone
-   * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
+   * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
+   * Lucy Liang, [Draw Lines on Phone](https://glitch.com/edit/#!/draw-lines-with-phone) | [diagram of code](https://docs.google.com/document/d/1MqJ4UQRp81MMQAPzS09kKNSbzPHURNMhACz-RqBB8k8/edit?usp=sharing)
    
 
 ### Draft of your Collective Collision

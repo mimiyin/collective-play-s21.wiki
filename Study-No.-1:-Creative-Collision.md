@@ -1,4 +1,4 @@
-Create a 5 minute creative collision for a group of 3+ participants where _people come together and somehow find meaning through doing something absurd._
+### Create a 5 minute creative collision for a group of 3+ participants where _people come together and somehow find meaning through doing something absurd._
 
 Put it on glitch.com. We will workshop a first draft in Week 4 and play-test your project in Week 5.
 

@@ -17,6 +17,7 @@
 * Lenin, [Collective Drawing](https://glitch.com/edit/#!/adaptive-panoramic-thursday?path=public%2Fscript.js%3A46%3A1) | 
 * Sam [brushing the tilt](https://glitch.com/edit/#!/fog-better-club) | [Diagram](https://drive.google.com/file/d/1KABqfBA58kw2iy8FGX-aHfVr792wnGD-/view?usp=sharing)
 * Eamon [Borg Collective](https://glitch.com/edit/#!/borg-draw) | [Diagram](https://photos.app.goo.gl/2xxhuuyLwRfs87s77)
+* Sasha [drawing code](https://glitch.com/edit/#!/violet-relic-marquis?path=public%2Findex.html%3A13%3A41) | [Diagram](https://drive.google.com/file/d/1XLEe_jXokua_pk6ocSg_eOuRLfsTV6sl/view?usp=drivesdk)
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)

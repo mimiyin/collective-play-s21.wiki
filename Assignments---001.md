@@ -22,6 +22,8 @@
   * Ahmed, [Absurd](https://docs.google.com/document/d/1127-CDVwPKuV-KaOOpiLpPGnl-L8Qkaaxybvm_KDKB8/edit?usp=sharing)|[ colored circle](https://glitch.com/edit/#!/week2procircle)
   * Lucy Liang, [Absurd](https://docs.google.com/document/d/1ZtFglGLT7Uubscms7H57Qh8Cm_a1Vt850xMQWLwjeBE/edit?usp=sharing)| [cross ball](https://glitch.com/edit/#!/colorful-balls-socket)| [diagram](https://docs.google.com/document/d/1Lhg-uf1P1EXC83WQawAjTXKyr4L66kmIu_OQW6Es2x4/edit?usp=sharing)
 * Sara, [Absurd + Diagram](https://wp.nyu.edu/sararo/category/sp21/collectiveplay/) | [My App Glitch ](https://glitch.com/edit/#!/wk2-my-app-info)
+* Angelo, [absurd](https://docs.google.com/document/d/1bP0DCWWVNvt95QXA9fecWZLIWISG-ixHNmgQeUPnNFM/edit?usp=sharing)|[sending mouseclicks](https://glitch.com/edit/#!/sending-mouseclicks?path=public%2Findex.html%3A1%3A0)|[diagram](https://docs.google.com/document/d/1aAFfeL3fhVDZXkuC-rTomAAMAY0aVsdGbOZUQ91bUrs/edit?usp=sharing)
+
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.

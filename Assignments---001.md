@@ -6,8 +6,9 @@
    * Vivien Kong, [Phone Draw](https://glitch.com/edit/#!/phone-play) | [Diagram](https://photos.app.goo.gl/BrPwU9w1bsP4g7fe7)
 
 ### Draft of your Collective Collision
-   * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)
-
+   * Name, [Sketch on glitch.com](url) | [Link to Instructions](URL)
+   * Angelo, Yona, ENTUNG [draw-the-world](https://glitch.com/edit/#!/draw-the-word?path=README.md%3A1%3A0) | [Draft && Instructions](https://docs.google.com/document/d/1easfadY50TrtrLDTzX1gpDC9p_-CPdwD8oSTBqqg_cY/edit?ts=60356536)
+   
 # Week 2: Hello Sockets
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)
    * Matthew Li, [street photography](https://drive.google.com/file/d/1RiVmZGq6d46EYvaQliCDarrOi5zdXS_Q/view?usp=sharing) | [click to float](https://glitch.com/edit/#!/click-to-float?path=public%2Fsketch.js%3A47%3A18) | [diagram](https://drive.google.com/file/d/1piB9KV2yjrMSB6z9N6rdw-7ipt0GJ2tH/view?usp=sharing)

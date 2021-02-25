@@ -3,7 +3,7 @@
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
    * Lucy Liang, [Draw Lines on Phone](https://glitch.com/edit/#!/draw-lines-with-phone) | [diagram of code](https://docs.google.com/document/d/1MqJ4UQRp81MMQAPzS09kKNSbzPHURNMhACz-RqBB8k8/edit?usp=sharing)
    * Yona Ngo, [Draw Lines on Phone](https://glitch.com/edit/#!/scintillating-wood-philosophy) | [diagram of code](https://docs.google.com/document/d/1jaPgRmPMwIr6PpcGHis6ijZAQbNEDR0TgrCGPPno5FQ/edit?usp=sharing)
-   
+   * Vivien Kong, [Phone Draw] (https://glitch.com/edit/#!/phone-play) | [diagram](https://photos.app.goo.gl/BrPwU9w1bsP4g7fe7)
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)

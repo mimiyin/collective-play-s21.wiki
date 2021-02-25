@@ -5,6 +5,7 @@
    * Yona Ngo, [Draw Lines on Phone](https://glitch.com/edit/#!/scintillating-wood-philosophy) | [diagram of code](https://docs.google.com/document/d/1jaPgRmPMwIr6PpcGHis6ijZAQbNEDR0TgrCGPPno5FQ/edit?usp=sharing)
    * Vivien Kong, [Phone Draw](https://glitch.com/edit/#!/phone-play) | [Diagram](https://photos.app.goo.gl/BrPwU9w1bsP4g7fe7)
 * Sarah Koh, [Drawing on Phone](https://glitch.com/edit/#!/drawing-verbose-level) |
+* Sara Ro, [mobile assignment](https://glitch.com/edit/#!/mini-drawing-on-mobile)
 
 
 ### Draft of your Collective Collision

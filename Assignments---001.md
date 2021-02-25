@@ -13,7 +13,7 @@
    * Angelo, Yona, ENTUNG [draw-the-world](https://glitch.com/edit/#!/draw-the-word?path=README.md%3A1%3A0) | [Draft && Instructions](https://docs.google.com/document/d/1easfadY50TrtrLDTzX1gpDC9p_-CPdwD8oSTBqqg_cY/edit?usp=sharing)
    * Vivien, Kariina, Ahmed, Anh [up-down-left-right](https://creativecollisionmytest2.glitch.me/) | [Instructions](https://docs.google.com/document/d/16lULUFOiSdY6Jl9QIrePPFm__-FeplHIcojkf5rMCww/edit?usp=sharing)
 * Sara, Shin, Lucy, Mathew [Button](https://musical-chair-assassin-wk4.glitch.me) | [Instructions](https://docs.google.com/presentation/d/1m6iYAxR5H1TyqMvBbvFqEO7RDTuoPp8AhTeZPyHfdQo/edit?usp=sharing)
-* Sarah, Saira, Shin [Colors](https://colour-collision-two.glitch.me) | [Instructions](https://docs.google.com/document/d/1fjrVnWht_2hdSy6dbrvdY2PXFiDo0oXh1JTJfLfe9ao/edit?usp=sharing)
+* Sarah, Saira, Qashka [Colors](https://colour-collision-two.glitch.me) | [Instructions](https://docs.google.com/document/d/1fjrVnWht_2hdSy6dbrvdY2PXFiDo0oXh1JTJfLfe9ao/edit?usp=sharing)
    
 # Week 2: Hello Sockets
    * Name, [The Absurd Thing I do...](url) | [title of sketch on glitch.com](url) | [diagram of your code](url)

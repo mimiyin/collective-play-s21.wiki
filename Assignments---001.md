@@ -6,6 +6,7 @@
    * Vivien Kong, [Phone Draw](https://glitch.com/edit/#!/phone-play) | [Diagram](https://photos.app.goo.gl/BrPwU9w1bsP4g7fe7)
 * Sarah Koh, [Drawing on Phone](https://glitch.com/edit/#!/drawing-verbose-level) |
 * Sara Ro, [mobile assignment](https://glitch.com/edit/#!/mini-drawing-on-mobile)
+* Kariina Altosaar [Rotation drawing](https://glitch.com/edit/#!/rotationdrawingtest?path=public%2Fsketch.js%3A69%3A79)[Diagram](https://www.notion.so/Sockets-with-Rotation-Drawing-a6ee62d0ad3d489f83d5f4b24f9d9828)
 
 
 ### Draft of your Collective Collision

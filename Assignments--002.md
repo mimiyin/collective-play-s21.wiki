@@ -39,6 +39,7 @@
 * Themis, [The Absurd Thing I do...](https://medium.com/collective-play/shared-canvas-and-the-absurd-827f03bafd12) | [Shared Canvas](https://cp-assignment-2-4.glitch.me/) | [Diagram](https://docs.google.com/presentation/d/1S6rnagiXTRd40OKVemN4xZwDovcgzm2WijVFeVYFGpw/edit#slide=id.p)
 * Echo Tang [absurd thing](http://wp.nyu.edu/echotang52/collective-play-02/ ) | [Sonnet](https://glitch.com/edit/#!/rainy-snapdragon-lifter?path=public%2Fsketch.js%3A39%3A18) | [Diagram](http://wp.nyu.edu/echotang52/collective-play-02-2/)
 * David Leyva, [The Absurd Thing I Do](https://wp.nyu.edu/davidaleyva/week-2-something-absurd-that-i-do/) | [COVID World Map Part 2](https://glitch.com/edit/#!/covid-world-map-part2) | [Diagram](https://drive.google.com/file/d/1agkuOUKh1y7KvX8-8vnjZW5BYc1O3_LK/view?usp=sharing)
+* Angela Li [type an](https://glitch.com/edit/#!/type-ang)
 
 # Week 1: Hello Web Server, Hello Glitch.com
    * Name, [title of sketch on glitch.com](url) - Please link to "edit" url so I can see the code.

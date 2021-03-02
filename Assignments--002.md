@@ -9,7 +9,7 @@
    * Echo & Sam & Timmy, [Shakes A Pear](https://glitch.com/edit/#!/peppered-humane-border) | [Rules](https://docs.google.com/document/d/1dI8jhdG_sf2b6RSddLNs6ZFHDAjPxsiGdvvaKqpO3Hk/edit?usp=sharing) | [Diagram of Code](http://wp.nyu.edu/echotang52/1451-2/)
    * Maddie, David, Themis, [Sync or Sink](https://glitch.com/edit/#!/demo-group-4-cp-playtesting?path=server.js%3A4%3A28) | [Instructions](https://docs.google.com/presentation/d/17Pzwqm1pNlpSZSyRQuXyVS7_OsU6bWsQnaGAfCbqMQQ/edit#slide=id.gc26f62b1e4_0_94) | [Diagram](https://drive.google.com/file/d/1OC_osgKAVE6F_Zjn1W7VcKUjYlC_wJVA/view?usp=sharing)
 * Iris, Eamon, John, Wanting, [Don't Say the Word](https://glitch.com/edit/#!/dontsaythewordstorymodeupdate1) | [Instructions](https://docs.google.com/document/d/1Gn5rA3jVva60pNkoIFqU2SJAKsUPYX7CR_MNGs7sVNs/edit?usp=sharing) | [Diagram](https://drive.google.com/file/d/14PbF9AMDxKVDlmygwAofdggBs00G95AF/view?usp=sharing)
-* Young,Lenin,Angela,Sasha, [Edit link to project on glitch.com](https://glitch.com/edit/#!/cp-word-flow-game) | [Link to Instructions](url) | [Diagram of Code]() - Label what you worked on. 
+* Young,Lenin,Angela,Sasha, [Word Flow](https://glitch.com/edit/#!/cp-word-flow-game) | [Link to Instructions](https://docs.google.com/document/d/1YOz4OTGkblJYO8W2ibdPPQiH1C9C5_5VzgJZu6U6aJE/edit#heading=h.uh06yji02odi) | [Diagram of Code](https://miro.com/app/board/o9J_lSUCYyY=/) - Label what you worked on. 
 
 ***
 

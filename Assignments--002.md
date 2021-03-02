@@ -1,6 +1,6 @@
 # Week 4: Creative Collisions Play-Test
    * Name, [Edit link to project on glitch.com](url) | [Link to Instructions](url) | [Diagram of Code]() - Label what you worked on. 
-   * Echo & Sam & Timmy, [Shakes A Pear](https://glitch.com/edit/#!/peppered-humane-border) | [Rules](https://docs.google.com/document/d/1dI8jhdG_sf2b6RSddLNs6ZFHDAjPxsiGdvvaKqpO3Hk/edit?usp=sharing) | [Diagram of Code]()
+   * Echo & Sam & Timmy, [Shakes A Pear](https://glitch.com/edit/#!/peppered-humane-border) | [Rules](https://docs.google.com/document/d/1dI8jhdG_sf2b6RSddLNs6ZFHDAjPxsiGdvvaKqpO3Hk/edit?usp=sharing) | [Diagram of Code](http://wp.nyu.edu/echotang52/1451-2/)
    * Maddie, David, Themis, [Edit link to project on glitch.com](https://glitch.com/edit/#!/demo-group-4-cp-playtesting?path=server.js%3A4%3A28) | [Link to Instructions](https://docs.google.com/presentation/d/17Pzwqm1pNlpSZSyRQuXyVS7_OsU6bWsQnaGAfCbqMQQ/edit#slide=id.gc26f62b1e4_0_94) | [Diagram of Code]()
 
 ***

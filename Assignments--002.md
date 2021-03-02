@@ -2,7 +2,7 @@
    * Name, [Edit link to project on glitch.com](url) | [Link to Instructions](url) | [Diagram of Code]() - Label what you worked on. 
    * Echo & Sam & Timmy, [Shakes A Pear](https://glitch.com/edit/#!/peppered-humane-border) | [Rules](https://docs.google.com/document/d/1dI8jhdG_sf2b6RSddLNs6ZFHDAjPxsiGdvvaKqpO3Hk/edit?usp=sharing) | [Diagram of Code](http://wp.nyu.edu/echotang52/1451-2/)
    * Maddie, David, Themis, [Sync or Sink](https://glitch.com/edit/#!/demo-group-4-cp-playtesting?path=server.js%3A4%3A28) | [Instructions](https://docs.google.com/presentation/d/17Pzwqm1pNlpSZSyRQuXyVS7_OsU6bWsQnaGAfCbqMQQ/edit#slide=id.gc26f62b1e4_0_94) | [Diagram](https://drive.google.com/file/d/1OC_osgKAVE6F_Zjn1W7VcKUjYlC_wJVA/view?usp=sharing)
-
+* Iris, Eamon, John, Wanting [Don't Say the Word](https://glitch.com/edit/#!/dontsaythewordstorymodeupdate1) | [Instructions](https://docs.google.com/document/d/1Gn5rA3jVva60pNkoIFqU2SJAKsUPYX7CR_MNGs7sVNs/edit?usp=sharing) | [Diagram]()
 ***
 
 # Week 3: Hello Users

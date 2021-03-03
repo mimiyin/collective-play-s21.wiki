@@ -1,4 +1,4 @@
-# Week 5: Hello Users
+# Week 5: Catch Your Breath
 ### Mini-Assignment: Hello Namespacing
    * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
 

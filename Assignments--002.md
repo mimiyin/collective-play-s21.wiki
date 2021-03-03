@@ -1,6 +1,9 @@
 # Week 5: Hello Users
 ### Mini-Assignment: Hello Namespacing
-   * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
+   * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
+
+### Re-post your Creative Collisions Code
+   * Names, [Sketch on glitch.com](url) | [updated diagram](url)
 
 ***
 

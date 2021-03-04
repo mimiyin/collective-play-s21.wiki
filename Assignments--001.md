@@ -1,1 +1,1 @@
-* Musical Chair Lottery [diagram](https://drive.google.com/file/d/1Lqfsy0_1shjUZUxwaxgFLbj7agjy3U1a/view?usp=sharing) | glitch [code ](https://chaotic-musical-chair.glitch.me/) 
+* Lucy & Matt & Sara & Shin, Musical Chair Lottery [diagram](https://drive.google.com/file/d/1Lqfsy0_1shjUZUxwaxgFLbj7agjy3U1a/view?usp=sharing) | glitch [code ](https://chaotic-musical-chair.glitch.me/) 

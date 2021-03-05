@@ -1,3 +1,12 @@
+# Week 5: Catch Your Breath
+### Mini-Assignment: Hello Namespacing
+   * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
+
+### Re-post your Creative Collisions Code
+   * Names, [Sketch on glitch.com](url) | [updated diagram](url)
+
+***
+
 # Week 4: Creative Collisions Play-Test
    * Name, [Edit link for the project on glitch.com](url) | [Link to Instructions](url) | [Diagram of Code]() - Label what you worked on. 
 

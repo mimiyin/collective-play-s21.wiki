@@ -26,6 +26,7 @@
 * Kariina Altosaar, [Rotation drawing](https://glitch.com/edit/#!/rotationdrawingtest?path=public%2Fsketch.js%3A69%3A79) | [Diagram](https://www.notion.so/Sockets-with-Rotation-Drawing-a6ee62d0ad3d489f83d5f4b24f9d9828)
 * LIU ENTUNG, [drawing-with-the-phone](https://glitch.com/edit/#!/drawing-with-the-phone)
 * MATTHEW LI, [phone draw](https://glitch.com/edit/#!/phonedraw?path=public%2Fsketch.js%3A86%3A32) | [diagram](https://drive.google.com/file/d/1vxXluwOfaBfeiQD9A-ZLVj-GbWMCiYQU/view?usp=sharing)
+* Qashka Rulino, [phone drawing](https://glitch.com/edit/#!/q-phone-drawing)
 
 
 ### Draft of your Collective Collision

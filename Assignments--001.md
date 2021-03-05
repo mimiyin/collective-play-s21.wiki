@@ -21,7 +21,7 @@
    * Lucy Liang, [Draw Lines on Phone](https://glitch.com/edit/#!/draw-lines-with-phone) | [diagram of code](https://docs.google.com/document/d/1MqJ4UQRp81MMQAPzS09kKNSbzPHURNMhACz-RqBB8k8/edit?usp=sharing)
    * Yona Ngo, [Draw Lines on Phone](https://glitch.com/edit/#!/scintillating-wood-philosophy) | [diagram of code](https://docs.google.com/document/d/1jaPgRmPMwIr6PpcGHis6ijZAQbNEDR0TgrCGPPno5FQ/edit?usp=sharing)
    * Vivien Kong, [Phone Draw](https://glitch.com/edit/#!/phone-play) | [Diagram](https://photos.app.goo.gl/BrPwU9w1bsP4g7fe7)
-* Sarah Koh, [Drawing on Phone](https://glitch.com/edit/#!/drawing-verbose-level) |
+* Sarah Koh, [Drawing on Phone](https://glitch.com/edit/#!/drawing-verbose-level) |[Diagram](https://drive.google.com/file/d/1kmo_SFw-M6eOclNs5y3ZEjOsgzhTND4L/view?usp=sharing)
 * Sara Ro, [mobile assignment](https://glitch.com/edit/#!/mini-drawing-on-mobile)
 * Kariina Altosaar, [Rotation drawing](https://glitch.com/edit/#!/rotationdrawingtest?path=public%2Fsketch.js%3A69%3A79) | [Diagram](https://www.notion.so/Sockets-with-Rotation-Drawing-a6ee62d0ad3d489f83d5f4b24f9d9828)
 * LIU ENTUNG, [drawing-with-the-phone](https://glitch.com/edit/#!/drawing-with-the-phone)

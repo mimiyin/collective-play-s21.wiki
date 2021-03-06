@@ -31,6 +31,7 @@
 * Sam [brushing the tilt](https://glitch.com/edit/#!/fog-better-club) | [Diagram](https://drive.google.com/file/d/1KABqfBA58kw2iy8FGX-aHfVr792wnGD-/view?usp=sharing)
 * Eamon [Borg Collective](https://glitch.com/edit/#!/borg-draw) | [Diagram](https://photos.app.goo.gl/2xxhuuyLwRfs87s77)
 * Sasha [drawing code](https://glitch.com/edit/#!/violet-relic-marquis?path=public%2Findex.html%3A13%3A41) | [Diagram](https://drive.google.com/file/d/1XLEe_jXokua_pk6ocSg_eOuRLfsTV6sl/view?usp=drivesdk)
+* Young, [drawing ellipse](https://glitch.com/edit/#!/cp-003) | [diagram](https://drive.google.com/file/d/1co2uIgen5WMiaal3hzVWLn3mWgIjawGO/view?usp=sharing)
 
 ### Draft of your Collective Collision
    * Name, [Sketch on glitch.com](url) | [Link to Instructions](url)

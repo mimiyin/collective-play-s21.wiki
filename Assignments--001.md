@@ -28,7 +28,7 @@
 * LIU ENTUNG, [drawing-with-the-phone](https://glitch.com/edit/#!/drawing-with-the-phone)
 * MATTHEW LI, [phone draw](https://glitch.com/edit/#!/phonedraw?path=public%2Fsketch.js%3A86%3A32) | [diagram](https://drive.google.com/file/d/1vxXluwOfaBfeiQD9A-ZLVj-GbWMCiYQU/view?usp=sharing)
 * Qashka Rulino, [phone drawing](https://glitch.com/edit/#!/q-phone-drawing)
-* Ahmed Mostafa, [phone circle drawing](https://glitch.com/edit/#!/week3-projecta) | [Diagram] (https://drive.google.com/file/d/1BlqtZ0osNKxy6kIyJlBkWwm-xJFYWNtR/view?usp=sharing)
+* Ahmed Mostafa, [phone circle drawing](https://glitch.com/edit/#!/week3-projecta) | [Diagram](https://drive.google.com/file/d/1BlqtZ0osNKxy6kIyJlBkWwm-xJFYWNtR/view?usp=sharing)
 
 
 ### Draft of your Collective Collision

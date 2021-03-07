@@ -2,7 +2,7 @@
 ### Mini-Assignment: Hello Namespacing
    * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
    * David Leyva, [My Second Drawing App](https://glitch.com/edit/#!/my-second-drawing-app) | [Diagram](https://drive.google.com/file/d/1HpwvdGBB5tYa86NPHJyFBaZ85N8WV71W/view?usp=sharing)
-
+* Wanting Mao, [Gif Namespacing Practice](https://glitch.com/edit/#!/gifnamespacingpractice) | [Diagram](https://drive.google.com/file/d/1T1JAo8m18Nu1DTKhkwnH4E2PysBDyKRu/view?usp=sharing)
 ### Re-post your Creative Collisions Code
    * Names, [Sketch on glitch.com](url) | [updated diagram](url)
 

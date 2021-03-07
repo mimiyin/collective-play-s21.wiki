@@ -1,6 +1,7 @@
 # Week 5: Catch Your Breath
 ### Mini-Assignment: Hello Namespacing
    * Name, [Sketch on glitch.com](url) | [diagram of your code](url)
+   * Maddie Gold, [444](https://glitch.com/edit/#!/class444?path=public%2Finput%2Fscript.js%3A1%3A0) | [diagram](https://docs.google.com/document/d/1FHb2dtv2_7xKSTvraDB0BuX6G1S30T1G7M8ZCu_RQPY/edit)
    * David Leyva, [My Second Drawing App](https://glitch.com/edit/#!/my-second-drawing-app) | [Diagram](https://drive.google.com/file/d/1HpwvdGBB5tYa86NPHJyFBaZ85N8WV71W/view?usp=sharing)
 * Wanting Mao, [Gif Namespacing Practice](https://glitch.com/edit/#!/gifnamespacingpractice) | [Diagram](https://drive.google.com/file/d/1T1JAo8m18Nu1DTKhkwnH4E2PysBDyKRu/view?usp=sharing)
 * Iris, [Colorful Pictionary - Namespace practice](https://glitch.com/edit/#!/guess-my-drawing) | [Diagram](https://drive.google.com/file/d/1Us65Jjd3ONVOqPI3nHW_NtSzmiP1iwP6/view?usp=sharing)

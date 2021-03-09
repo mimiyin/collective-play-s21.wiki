@@ -1,3 +1,8 @@
+# Week 6: Pairs
+   * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
+
+*****
+
 # Week 5: Catch Your Breath
 ### Mini-Assignment: Hello Namespacing
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)

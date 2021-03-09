@@ -9,7 +9,7 @@
 * Themis, [Namespace practice](https://glitch.com/edit/#!/namespace-assignment) | [Diagram](https://docs.google.com/presentation/d/1Lnw44uE2QvtDV61vXW-4MAoSK7jgNrVrDru-O93UZGI/edit#slide=id.p)
 * Timmy, [Namespaced ](https://periodic-elderly-dollar.glitch.me) | [diagram](https://imgur.com/lX3ihPi)
 * Sam [name space experience](https://glitch.com/edit/#!/scientific-giant-utahraptor) | diagram
-* Young, [Sketch on glitch.com](url) | [diagram of your code](URL)
+* Young, [draw the circles](https://glitch.com/edit/#!/cp-004) | [diagram of your code](URL)
 
 ### Re-post your Creative Collisions Code
    * Names, [drawing circles](https://glitch.com/edit/#!/cp-004) | [updated diagram](url)

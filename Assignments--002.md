@@ -15,6 +15,7 @@
 * Timmy, [Namespaced ](https://periodic-elderly-dollar.glitch.me) | [diagram](https://imgur.com/lX3ihPi)
 * Sam [name space experience](https://glitch.com/edit/#!/scientific-giant-utahraptor) | diagram
 * Young, [draw the circles](https://glitch.com/edit/#!/cp-004) | [diagram of your code](URL)
+* Sasha, [name space update](https://glitch.com/edit/#!/tartan-carnation-grease) | [diagram](http://wp.nyu.edu/tischschoolofthearts-sashalr/server-updated-diagram/)
 
 ### Re-post your Creative Collisions Code
    * Names, [drawing circles](https://glitch.com/edit/#!/cp-004) | [updated diagram](url)

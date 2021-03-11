@@ -2,6 +2,8 @@
 ### Mini-Assignment: Hello Namespacing
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
    * LIU ENTUNG, [w5-namepacing-practice](https://glitch.com/edit/#!/w5-namepacing-practice) - Something is wrong with the output?
+   * ANGELO TIU, [NAMESPACES](https://glitch.com/edit/#!/good-evening-namespaces?path=README.md%3A14%3A14)
+
 
 ### Re-post your Creative Collisions Code
    * Names, [Sketch on glitch.com](url) | [updated diagram](url)

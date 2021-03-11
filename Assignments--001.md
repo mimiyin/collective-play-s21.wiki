@@ -4,6 +4,7 @@
    * LIU ENTUNG, [w5-namepacing-practice](https://glitch.com/edit/#!/w5-namepacing-practice) - Something is wrong with the output?
    * ANGELO TIU, [NAMESPACES](https://glitch.com/edit/#!/good-evening-namespaces?path=README.md%3A14%3A14)  |  [DIAGRAM]
    * Eamon, [Borg Namespaces](https://glitch.com/edit/#!/borg-draw) | [Diagram](https://drive.google.com/file/d/1Mwv65XJjvKYZ1Mj_VBUTTNBJY2KUVSab/view?usp=sharing)
+   * Kariina Altosaar, [eat-m with namespacing](https://glitch.com/edit/#!/eat-m-namespace?path=README.md%3A1%3A0)
 
 
 ### Re-post your Creative Collisions Code

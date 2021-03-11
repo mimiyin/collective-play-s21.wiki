@@ -3,7 +3,7 @@
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
    * LIU ENTUNG, [w5-namepacing-practice](https://glitch.com/edit/#!/w5-namepacing-practice) - Something is wrong with the output?
    * ANGELO TIU, [NAMESPACES](https://glitch.com/edit/#!/good-evening-namespaces?path=README.md%3A14%3A14)  |  [DIAGRAM]
-   * Eamon, [Borg draw - namespaces](https://glitch.com/edit/#!/borg-draw)
+   * Eamon, [Borg Namespaces](https://glitch.com/edit/#!/borg-draw)
 (https://drive.google.com/file/d/1aIWSvSD3VGSWJ1ooZXeBptOZKRapy6YN/view?usp=sharing)
 
 

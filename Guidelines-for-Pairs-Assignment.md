@@ -14,15 +14,12 @@
   * Design how you want people to be physically in relation to each other? How are they communicating? (Direct contact? Contact through a 3rd object? Eyes? Sound? Extra-Sensory-Perception?)
    * _Section 002:_ Are we all in the main meeting room? Or is each pair in a private breakout room?
  
-### Overarching Question:
-Is complete equality in a relationship achievable? Desirable? How would you measure it?
-
 ### How do I incorporate sockets?
 
 (Like the first assignment, sockets should only be one layer of the interaction.)
 
 1. As a challenge. Can we type the same thing? Can we draw the same thing? Can we press at the same time? Can we choose the same thing? Can we tilt to the same angle?
 
-2. And as feedback or evidence of what happened during the interaction. Did we draw together? Did we type the same thing? Did we press at the same time? Did we choose the same thing? Did we tilt to the same angle?
+1. And as feedback or evidence of what happened during the interaction. Did we draw together? Did we type the same thing? Did we press at the same time? Did we choose the same thing? Did we tilt to the same angle?
 
-Take a closer look at these examples for [how to collect movement data from your phone sensors](https://github.com/mimiyin/collective-play-s21#data-you-could-send).
+1. Take a closer look at these examples for [how to collect movement data from your phone sensors](https://github.com/mimiyin/collective-play-s21#data-you-could-send).

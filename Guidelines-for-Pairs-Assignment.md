@@ -1,4 +1,4 @@
-Create a 5-minute experience for 2 people where they can connect through reticence, through intentional listening, through following rather than leading. Do you ever get to a point where you don't know who's leading and who's following?
+#### Create a 5-minute experience for 2 people where they can connect through reticence, through intentional listening, through following rather than leading. Do you ever get to a point where you don't know who's leading and who's following?
 
 ### Questions:
 

@@ -1,6 +1,6 @@
 Create a 5-minute experience for 2 people where they can connect through reticence, through intentional listening, through following rather than leading. Do you ever get to a point where you don't know who's leading and who's following?
 
-### Here are some things to chew on:
+### Questions:
 
 1. Can you tell who's leading and who's following? How does your design make it more objective?
 
@@ -10,7 +10,9 @@ Create a 5-minute experience for 2 people where they can connect through reticen
 
 1. Can you solve the problem of "being perceived?"
 
-Design how you want people to be physically in relation to each other? How are they communicating? (Direct contact? Contact through a 3rd object? Eyes? Sound? Extra-Sensory-Perception?)
+### Design Spec:
+  * Design how you want people to be physically in relation to each other? How are they communicating? (Direct contact? Contact through a 3rd object? Eyes? Sound? Extra-Sensory-Perception?)
+   * _Section 002:_ Are we all in the main meeting room? Or is each pair in a private breakout room?
  
 ### Overarching Question:
 Is complete equality in a relationship achievable? Desirable? How would you measure it?

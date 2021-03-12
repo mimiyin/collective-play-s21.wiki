@@ -11,7 +11,7 @@
 1. Can you solve the problem of "being perceived?"
 
 ### Design Spec:
-  * Design how you want people to be physically in relation to each other? How are they communicating? (Direct contact? Contact through a 3rd object? Eyes? Sound? Extra-Sensory-Perception?)
+  * How you want people to be in relation to each other physically? How are they communicating? (Direct contact? Contact through a 3rd object? Eyes? Sound? Extra-Sensory-Perception?)
    * _Section 002:_ Are we all in the main meeting room? Or is each pair in a private breakout room?
  
 ### How do I incorporate sockets?

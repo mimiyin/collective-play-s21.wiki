@@ -7,6 +7,7 @@
 # Week 6: Pairs
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
    * David Leyva and Angela Li, [Random Drawing Challenge](https://glitch.com/edit/#!/random-drawing-challenge) | [Diagram](https://drive.google.com/file/d/1_-CxtUAlsiDO1j8ILhs4MGb9RpNDrIGT/view?usp=sharing)
+ * Young and Themis, [Adding](https://editor.p5js.org/youngmchoi/present/7sxKGgisk)/[Subtracting](https://editor.p5js.org/themis/present/-ei6N0d1L) | [Diagram](https://docs.google.com/presentation/d/1ZJRVXUKqZsnHY4fl6DlyUZJyw4l-Be4_MT3I4i1k3XA/edit?usp=sharing)
 
 *****
 

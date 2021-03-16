@@ -10,6 +10,7 @@
  * Young and Themis, [Adding](https://editor.p5js.org/youngmchoi/present/7sxKGgisk)/[Subtracting](https://editor.p5js.org/themis/present/-ei6N0d1L) | [Diagram](https://docs.google.com/presentation/d/1ZJRVXUKqZsnHY4fl6DlyUZJyw4l-Be4_MT3I4i1k3XA/edit?usp=sharing)
 * Iris and Sasha, [Follow My Line](https://glitch.com/edit/#!/follow-my-line) | [Diagram](https://drive.google.com/file/d/1wh4i-LAz5fLIb4AM_O_OywTQ9yZ3PZbI/view?usp=sharing)
 * Lenin and Wanting, [As One](https://glitch.com/edit/#!/as-one) | [Diagram](https://drive.google.com/file/d/1kw57sTJdb5V4uBza9XIa1TI-IDEHiKvq/view?usp=sharing)
+* Sam, John and Echo, [Killing Balmy](https://editor.p5js.org/samheckle/sketches/-siAdQ_5A) | [Diagram and Rule](https://docs.google.com/document/d/1kt5RIcKeFqjBWSpdy0P4s2c8YBfCo1lwuXL5vtVsYwE/edit#)
 
 *****
 

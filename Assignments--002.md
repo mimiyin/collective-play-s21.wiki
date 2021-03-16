@@ -1,3 +1,9 @@
+# Week 7: Hello Queueing
+### Mini-Assignment: Keeping track of connected sockets.
+   * Name, [Sketch on glitch.com](url)
+
+*****
+
 # Week 6: Pairs
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
    * David Leyva and Angela Li, [Random Drawing Challenge](https://glitch.com/edit/#!/random-drawing-challenge) | [Diagram](https://drive.google.com/file/d/1_-CxtUAlsiDO1j8ILhs4MGb9RpNDrIGT/view?usp=sharing)

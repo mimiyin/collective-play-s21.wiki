@@ -1,6 +1,7 @@
 # Week 7: Hello Queueing
 ### Mini-Assignment: Keeping track of connected sockets.
    * Name, [Sketch on glitch.com](url)
+   * David Leyva, [Connected Sockets Assignment](https://glitch.com/edit/#!/connected-sockets-assignment)
 
 *****
 

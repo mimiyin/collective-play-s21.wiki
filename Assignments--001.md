@@ -5,7 +5,7 @@
 * Angelo & Qashka [Mind Reading WOW](https://glitch.com/edit/#!/mind-reading-wow)
 * Kariina & ENTUNG [Clap-Together](https://clap-1.glitch.me/)
 * Anh & Shin [Breathe](https://glitch.com/edit/#!/breathe-mar18?path=public%2Finput%2Fsketch.js%3A8%3A15) 
-* Ahmed, Sarah & Yona [Reticence Game](https://glitch.com/edit/#!/reticence-game) 
+* Ahmed, Sarah & Yona [Reticence Game](https://glitch.com/edit/#!/reticence-game) | [Guidelines](https://docs.google.com/document/d/1q9ml_BAosNeHp3w9OX8CV4DUAHGVzOfkVRWhKrZq3y4/edit?usp=sharing)
 * Matthew & Eamon [Tempo Sync](https://glitch.com/edit/#!/tempo-sync-remix)
 
 

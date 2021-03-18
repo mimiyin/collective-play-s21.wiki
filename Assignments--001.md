@@ -2,6 +2,7 @@
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
 * Sara & Vivien [Duel to Connect](https://hulking-imported-column.glitch.me/input/) & [Output](https://hulking-imported-column.glitch.me/output) | [Diagram](https://s18798.pcdn.co/sararo/wp-content/uploads/sites/19556/2021/03/Untitled_Artwork-2.jpg)
 * Lucy & Saira [Collaborative Musical Drawing](https://glitch.com/edit/#!/collaborative-musical-drawing) | [Diagram](https://drive.google.com/file/d/1rj8YPXPUmRGtIED9i2UXWn0Ovu5R_G1u/view?usp=sharing)
+* Angelo & Qashka [Mind Reading WOW](https://glitch.com/edit/#!/mind-reading-wow)
 
 *****
 

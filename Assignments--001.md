@@ -4,7 +4,7 @@
 * Lucy & Saira [Collaborative Musical Drawing](https://glitch.com/edit/#!/collaborative-musical-drawing) | [Diagram](https://drive.google.com/file/d/1rj8YPXPUmRGtIED9i2UXWn0Ovu5R_G1u/view?usp=sharing)
 * Angelo & Qashka [Mind Reading WOW](https://glitch.com/edit/#!/mind-reading-wow)
 * Kariina & ENTUNG [Clap-Together](https://clap-1.glitch.me/)
-* Anh & Shin [Breathe] (https://glitch.com/edit/#!/breathe-mar18?path=public%2Finput%2Fsketch.js%3A8%3A15) 
+* Anh & Shin [Breathe](https://glitch.com/edit/#!/breathe-mar18?path=public%2Finput%2Fsketch.js%3A8%3A15) 
 
 
 *****

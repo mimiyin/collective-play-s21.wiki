@@ -1,6 +1,6 @@
 # Week 6: Pairs
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
-* Sara & Vivien [Duel to Connect](https://hulking-imported-column.glitch.me/input/) 
+* Sara & Vivien [Duel to Connect](https://hulking-imported-column.glitch.me/input/) | [Diagram](https://s18798.pcdn.co/sararo/wp-content/uploads/sites/19556/2021/03/Untitled_Artwork-2.jpg)
 
 *****
 

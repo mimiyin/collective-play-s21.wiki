@@ -1,3 +1,9 @@
+# Week 7: Hello Queueing
+### Mini-Assignment: Keeping track of connected sockets.
+   * Name, [Sketch on glitch.com](url)
+
+*****
+
 # Week 6: Pairs
    * Name, [Sketch on glitch.com](url) | [diagram of your code](URL)
 * Sara & Vivien [Duel to Connect](https://glitch.com/edit/#!/hulking-imported-column) | [Diagram](https://s18798.pcdn.co/sararo/wp-content/uploads/sites/19556/2021/03/Untitled_Artwork-2.jpg)

@@ -1,14 +1,17 @@
 ### _Create a 5-minute experience for 2 people where they can connect through reticence, through intentional listening, through following rather than leading. Do you ever get to a point where you don't know who's leading and who's following?_
 
-### Questions:
+### Questions for the Creators:
+1. How will people communicate?
+2. What are they allowed to do? What aren't they allowed to do?
+3. How do you prevent blatant gesturing?
+
+### Questions for the Participants:
 
 1. Can you tell who's leading and who's following? How does your design make it more objective?
 
 1. Do you ever attain a feeling of limbo where neither person is leading or following? (e.g. Do you ever end up staring at the sink or looking out the wrong window?)
 
 1. Do you ever stop planning your decisions and make decisions truly in the moment?
-
-1. Can you solve the problem of "being perceived?"
 
 ### Design Spec:
   * How you want people to be in relation to each other physically? How are they communicating? (Direct contact? Contact through a 3rd object? Eyes? Sound? Extra-Sensory-Perception?)

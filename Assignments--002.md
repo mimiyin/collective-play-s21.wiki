@@ -2,7 +2,7 @@
 ### Mini-Assignment: Keeping track of connected sockets.
    * Name, [Sketch on glitch.com](url)
    * David Leyva, [Connected Sockets Assignment](https://glitch.com/edit/#!/connected-sockets-assignment)
-
+* Wanting Mao, [Server Side Code Gif](https://glitch.com/edit/#!/serversidecodegif)
 *****
 
 # Week 6: Pairs

@@ -3,7 +3,7 @@
    * Name, [Sketch on glitch.com](url)
    * David Leyva, [Connected Sockets Assignment](https://glitch.com/edit/#!/connected-sockets-assignment)
 * Wanting Mao, [Server Side Code Gif](https://glitch.com/edit/#!/serversidecodegif)
-* Themis, [Order of Conections](https://glitch.com/edit/#!/order-of-connections?path=server.js%3A3%3A21)
+* Themis, [Order of Connections](https://glitch.com/edit/#!/order-of-connections?path=server.js%3A3%3A21)
 
 *****
 

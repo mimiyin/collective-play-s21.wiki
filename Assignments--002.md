@@ -1,6 +1,7 @@
 # Week 7: Hello Queueing
 ### Mini-Assignment: Keeping track of connected sockets.
    * Name, [Sketch on glitch.com](url)
+* Maddie Gold, [socket connections](https://glitch.com/edit/#!/spriiiiing?path=server.js%3A92%3A0)
    * David Leyva, [Connected Sockets Assignment](https://glitch.com/edit/#!/connected-sockets-assignment)
 * Wanting Mao, [Server Side Code Gif](https://glitch.com/edit/#!/serversidecodegif)
 * Themis, [Order of Connections](https://glitch.com/edit/#!/order-of-connections?path=server.js%3A3%3A21)

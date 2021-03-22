@@ -26,7 +26,7 @@
    * Eamon, [Borg Namespaces](https://glitch.com/edit/#!/borg-draw) | [Diagram](https://drive.google.com/file/d/1Mwv65XJjvKYZ1Mj_VBUTTNBJY2KUVSab/view?usp=sharing)
    * Kariina Altosaar, [eat-m with namespacing](https://glitch.com/edit/#!/eat-m-namespace?path=README.md%3A1%3A0)
 * Ahmed Mostafa, [draw with namespacing](https://glitch.com/edit/#!/w5-mini-namespacing)
-* Sarah Koh, [Dreams Namespaces](https://glitch.com/edit/#!/dreams-thin-manuscript)| Diagram
+* Sarah Koh, [Dreams Namespaces](https://glitch.com/edit/#!/dreams-thin-manuscript)| [Diagram](https://drive.google.com/file/d/19Itzw3SzN2BfnW3rKjM9fcxMHzQD5RRS/view?usp=sharing)
 
 
 

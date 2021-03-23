@@ -1,8 +1,9 @@
 1. Is the order explicit or does it only emerge when people take their turn?
 1. What determines order?
-   * Status
+   * Status / $$$
    * Time (first-come-first-serve)
-   * Need (triage in the ER)
+   * Personal Need (triage in the ER)
+   * Community Need (teachers and covid vaccine)
    * Random
 1. Is order enforced?
 1. Is the line itself visible?
@@ -31,6 +32,5 @@
    * What are the parameters of the most chill line you could imagine?
 
 ### Questions about Small Talk Line
-   * Who had the most impact on the conversation?
-   * Do certain people in the line matter more than others by virtue of when they go or how they perform when they go?
-   * How were you deciding what to contribute / what NOT to contribute.
+   * If the conversation was a river, where were the bends, oxbows and waterfalls? 
+   * Who had more impact on the conversation?

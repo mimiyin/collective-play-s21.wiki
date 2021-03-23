@@ -1,4 +1,14 @@
-# Week 7: Hello Queueing
+# Week 8: Queuing Draft
+
+### Mini-Assignment: Diagram the queuing example.
+   * Name, [Sketch on glitch.com](url)
+
+### Post a link to your draft project
+   * Names, [Sketch on glitch.com](url)
+
+*****
+
+# Week 7: Hello Queuing
 ### Mini-Assignment: Keeping track of connected sockets.
    * Name, [Sketch on glitch.com](url)
 * John Liu, [Ordered Sockets](https://glitch.com/edit/#!/weak-enormous-culotte?path=server.js%3A30%3A17)

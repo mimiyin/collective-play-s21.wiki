@@ -12,6 +12,7 @@
 * Iris, [Socket Connections](https://glitch.com/edit/#!/gmd-conductor-ver)
 * Young, [Socket Queueing](https://glitch.com/edit/#!/cp-005)
 * Sam [socks](https://glitch.com/edit/#!/earthy-amber-iguanodon)
+* Echo[DobbyHasASocket](https://glitch.com/edit/#!/excessive-persistent-reindeer?path=public%2Foutput%2Fsketch.js%3A53%3A77)
 
 *****
 

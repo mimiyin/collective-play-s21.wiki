@@ -1,9 +1,4 @@
 # Week 8: Queuing Draft
-
-### Mini-Assignment: Diagram the queuing example.
-   * Name, [Sketch on glitch.com](url)
-
-### Post a link to your draft project
    * Names, [Sketch on glitch.com](url)
 
 *****

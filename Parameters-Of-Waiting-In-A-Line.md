@@ -4,6 +4,7 @@
    * Time (first-come-first-serve)
    * Personal Need (triage in the ER)
    * Community Need (teachers and covid vaccine)
+   * Fit (parking spots)
    * Random
 1. Is order enforced?
 1. Is the line itself visible?
@@ -16,7 +17,7 @@
 1. Can you get back in line for another turn after you're done?
 1. Does each position in line hold a variable number of people? (e.g. checking in at airport)
 1. How small / big is the line? Are min/max lengths?
-1. Do you explicitly pass your turn to the next person? (e.g. Passing the baton.)
+1. Who or what is managing turns? Does each person pass their turn to the next person? (e.g. Passing the baton.)
    * Is sequential trust critical to passing the baton? (e.g. Hermit crabs)
 1. Do you have to wait for a particular person to join the line in order to kick off the line?
 1. Do you have to perform when it’s your turn? Are you excited or anxious about it?

@@ -10,6 +10,7 @@
 * Sasha [Socket Connections](https://glitch.com/edit/#!/ossified-sugared-hydrant)
 * Angela, [connection order](https://glitch.com/edit/#!/order-connection-an)
 * Iris, [Socket Connections](https://glitch.com/edit/#!/gmd-conductor-ver)
+* Young, [Socket Queueing](https://glitch.com/edit/#!/cp-005)
 
 *****
 

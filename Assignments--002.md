@@ -9,6 +9,7 @@
 * Timmy [Socket Order](https://glitch.com/edit/#!/majestic-liberating-paradox)
 * Sasha [Socket Connections](https://glitch.com/edit/#!/ossified-sugared-hydrant)
 * Angela, [connection order](https://glitch.com/edit/#!/order-connection-an)
+* Iris, [Socket Connections](https://glitch.com/edit/#!/gmd-conductor-ver)
 
 *****
 

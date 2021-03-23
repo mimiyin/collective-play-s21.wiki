@@ -14,13 +14,13 @@
 1. Is the thing you're in line for finite? Is there enough for everyone in line?
 1. Can you leave and come back to the line?
 1. Can you get back in line for another turn after you're done?
-1. Is being in a line THE WHOLE POINT?
 1. How big is the line?
 1. Do you explicitly pass your turn to the next person? (e.g. Passing the baton.)
 1. Do you have to perform when it’s your turn? Are you excited or anxious about it?
 1. In the code example, there is a way for you to make the system skip over someone so they don't get a turn. When would that superpower come in handy and what would you give up to prevent someone else from having their turn? 
 
 ### Questions
+   * Is being in a line THE WHOLE POINT?
    * Does LINE == WAIT? Can you have a line that doesn’t involve some form of waiting?
    * How do lines test our trust in...???
    * If there's only 1 piece of bread, do you get in line for it?

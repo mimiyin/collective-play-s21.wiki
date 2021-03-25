@@ -8,6 +8,7 @@
    * Matthew [queueueue](https://glitch.com/edit/#!/queueueue?path=server.js%3A20%3A0)
    * ENTUNG [Queueing test](https://glitch.com/edit/#!/queueing-w7)
    * Eamon [Queuelab](https://glitch.com/edit/#!/queuelab)
+   * Lucy [queue-socket-order](https://glitch.com/edit/#!/queue-socket-order)
 
 *****
 

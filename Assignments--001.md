@@ -9,6 +9,7 @@
    * ENTUNG [Queueing test](https://glitch.com/edit/#!/queueing-w7)
    * Eamon [Queuelab](https://glitch.com/edit/#!/queuelab)
    * Lucy [queue-socket-order](https://glitch.com/edit/#!/queue-socket-order)
+   * Sarah [Socket Queue](https://glitch.com/edit/#!/socket-connected)
 
 *****
 

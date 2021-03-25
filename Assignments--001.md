@@ -6,6 +6,7 @@
    * Kariina, [order of sockets](https://glitch.com/edit/#!/orderofsockets?path=server.js%3A42%3A4)`
    * Shin [Collective line](https://glitch.com/edit/#!/collective-line)
    * Matthew [queueueue](https://glitch.com/edit/#!/queueueue?path=server.js%3A20%3A0)
+   * ENTUNG [still trying to figure it out ...](https://glitch.com/edit/#!/queueing-w7)
 
 *****
 

@@ -23,6 +23,8 @@
 1. Do you have to perform when it’s your turn? Are you excited or anxious about it?
 1. What happens if you miss your turn? How easy is it to miss your turn?
 1. Is the order of the line constantly re-sorting itself?
+1. Is cutting allowed? encouraged? on pain of death? What forms of cutting?
+   * e.g. back-skipping where someone lets you cut _behind_ them.
 
 ### Questions
    * Are there lines where being in line is THE WHOLE POINT?

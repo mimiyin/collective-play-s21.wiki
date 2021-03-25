@@ -3,6 +3,7 @@
    * Name, [Sketch on glitch.com](url)
    * angelo, [hello-queueing](https://glitch.com/edit/#!/hello-queueing?path=server.js%3A1%3A0)
    * Ahmed, [Week7](https://glitch.com/edit/#!/week7-assy)
+   * Kariina, [order of sockets](https://glitch.com/edit/#!/orderofsockets?path=server.js%3A42%3A4)
 
 *****
 

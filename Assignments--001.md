@@ -1,3 +1,8 @@
+# Week 8: Queuing Draft
+   * Names, [Sketch on glitch.com](url)
+
+*****
+
 # Week 7: Hello Queueing
 ### Mini-Assignment: Keeping track of connected sockets.
    * Name, [Sketch on glitch.com](url)

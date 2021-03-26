@@ -41,6 +41,7 @@
    * Kariina Altosaar, [eat-m with namespacing](https://glitch.com/edit/#!/eat-m-namespace?path=README.md%3A1%3A0)
 * Ahmed Mostafa, [draw with namespacing](https://glitch.com/edit/#!/w5-mini-namespacing)
 * Sarah Koh, [Dreams Namespaces](https://glitch.com/edit/#!/dreams-thin-manuscript)| [Diagram](https://drive.google.com/file/d/19Itzw3SzN2BfnW3rKjM9fcxMHzQD5RRS/view?usp=sharing)
+* Qashka Rulino, [namespacing](https://glitch.com/edit/#!/q-namespacin)
 
 
 

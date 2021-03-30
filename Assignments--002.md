@@ -2,6 +2,7 @@
    * Names, [Sketch on glitch.com](url)
 * David, Sasha, Wanting, [Random Queue Drawing](https://glitch.com/edit/#!/randomqueuedrawing) | [Instructions](https://docs.google.com/document/d/1QBOHEHwz2IIdb0_NjC6onlwLA2dnqBXlmb-IBtHML9E/edit?usp=sharing)
 * Sam, Maddie, Young [glitch](https://glitch.com/edit/#!/tangible-irradiated-memory) | [instruction](https://docs.google.com/document/d/1qMjeWKbvgYVsgNOHALjxuVRdhhDoAjI_OmTUoSJbRkQ/edit)
+* Timmy, Angela, Iris [ISpy, USpy](https://glitch.com/edit/#!/queue-lineassignment)| [Instructions]()
 *****
 
 # Week 7: Hello Queuing

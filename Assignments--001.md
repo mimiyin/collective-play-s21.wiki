@@ -3,7 +3,7 @@
 
 *****
 
-# Week 7: Hello Queueing
+# Week 7: Hello Queuing
 ### Mini-Assignment: Keeping track of connected sockets.
    * Name, [Sketch on glitch.com](url)
    * angelo, [hello-queueing](https://glitch.com/edit/#!/hello-queueing?path=server.js%3A1%3A0)

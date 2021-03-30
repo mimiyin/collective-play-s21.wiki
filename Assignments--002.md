@@ -3,7 +3,7 @@
 * David, Sasha, Wanting, [Random Queue Drawing](https://glitch.com/edit/#!/randomqueuedrawing) | [Instructions](https://docs.google.com/document/d/1QBOHEHwz2IIdb0_NjC6onlwLA2dnqBXlmb-IBtHML9E/edit?usp=sharing)
 * Sam, Maddie, Young [glitch](https://glitch.com/edit/#!/tangible-irradiated-memory) | [instruction](https://docs.google.com/document/d/1qMjeWKbvgYVsgNOHALjxuVRdhhDoAjI_OmTUoSJbRkQ/edit)
 * Timmy, Angela, Iris [ISpy, USpy](https://glitch.com/edit/#!/queue-lineassignment)| [Instructions](https://docs.google.com/document/d/12dANXY_iqDK3ZD5Y0-OIqkt31J8Gfi7j305EA5Jj2T8/edit?usp=sharing)
-* Echo, John, Lenin, Themis, [Buzzing Queue](https://glitch.com/edit/#!/hey-im-spitballing?path=server.js%3A50%3A24)
+* Echo, John, Lenin, Themis, [Buzzing Queue](https://glitch.com/edit/#!/hey-im-spitballing?path=server.js%3A50%3A24) | [Instructions](https://docs.google.com/presentation/d/1H66OAQNsJDp8Rff4f9eLExj-LbFZHdxzDgmO1lyzKu8/edit#slide=id.gccd58bb8f5_0_0)
 *****
 
 # Week 7: Hello Queuing

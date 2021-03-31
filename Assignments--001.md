@@ -1,5 +1,6 @@
 # Week 8: Queuing Draft
-   * Names, [Composers in Queue](https://glitch.com/edit/#!/composers-in-queue)
+   * Names, [Sketch on glitch.com](url)
+   * Angelo, Sarah, Vivien, Yona, [Composers in Queue](https://glitch.com/edit/#!/composers-in-queue)
 
 *****
 

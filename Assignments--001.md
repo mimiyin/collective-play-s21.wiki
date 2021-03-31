@@ -1,5 +1,5 @@
 # Week 8: Queuing Draft
-   * Names, [Sketch on glitch.com](url)
+   * Names, [Composers in Queue](https://glitch.com/edit/#!/composers-in-queue)
 
 *****
 

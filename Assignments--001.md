@@ -19,6 +19,7 @@
    * Sarah [Socket Queue](https://glitch.com/edit/#!/socket-connected-order)
    * Qashka [queue](https://glitch.com/edit/#!/q-queue0)
    * Yona [queueing](https://glitch.com/edit/#!/queuing-users)
+* Sara [queue mini assign](https://glitch.com/edit/#!/mini-queuing-assign)
 
 *****
 

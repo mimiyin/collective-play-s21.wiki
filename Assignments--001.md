@@ -1,6 +1,7 @@
 # Week 8: Queuing Draft
    * Names, [Sketch on glitch.com](url)
    * Angelo, Sarah, Vivien, Yona, [Composers in Queue](https://glitch.com/edit/#!/composers-in-queue)|[Instructions](https://docs.google.com/document/d/1bmuOHKwqv8XCWIM8Jo76pijPrYLZZfLMEICGdgNt3dM/edit?usp=sharing)
+* Ahn,Qashka, Sara, Shin [Mystery of the Montello Family Murder](https://glitch.com/edit/#!/montello-family-murder) | [Instructions](https://drive.google.com/file/d/1MmggW0vA82q-oAQloozVoiLHB07e2w_5/view?usp=sharing)
 
 *****
 

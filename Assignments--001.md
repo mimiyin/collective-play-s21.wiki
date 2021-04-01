@@ -3,7 +3,7 @@
    * Angelo, Sarah, Vivien, Yona, [Composers in Queue](https://glitch.com/edit/#!/composers-in-queue)|[Instructions](https://docs.google.com/document/d/1bmuOHKwqv8XCWIM8Jo76pijPrYLZZfLMEICGdgNt3dM/edit?usp=sharing)
    * Ahn,Qashka, Sara, Shin [Mystery of the Montello Family Murder](https://glitch.com/edit/#!/montello-family-murder) | [Instructions](https://drive.google.com/file/d/1MmggW0vA82q-oAQloozVoiLHB07e2w_5/view?usp=sharing)
    * Ahmed, Matthew, lucy, ENTUNG [queue-sentence-project](https://glitch.com/edit/#!/queue-sentence-project)  | [Instructions](https://docs.google.com/document/d/1jTJYxSdsGRHq5VagnsSqRMGAM5zGq66r854IZo3CZ4w/edit)
-   * Kariina, Eamon, Saira [Button Queue] | [Instructions](https://docs.google.com/document/d/1fnd1dQ3oleopEs6tGXbUIQTl3N-M8v9jwC6kgp0Pokc/edit)
+   * Kariina, Eamon, Saira [Button Queue](https://qproj.glitch.me) | [Instructions](https://docs.google.com/document/d/1fnd1dQ3oleopEs6tGXbUIQTl3N-M8v9jwC6kgp0Pokc/edit)
 *****
 
 # Week 7: Hello Queuing

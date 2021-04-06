@@ -1,6 +1,7 @@
 # Week 9: Queuing
 *  Names, [Sketch on glitch.com](url)
 * Timmy, Angela, Iris [ISPY, USPY - VER 2.0](https://ispy-uspy-ver-2.glitch.me) | [Instructions]()
+* David, Sasha, Wanting, [Collective Queue Drawing](https://glitch.com/edit/#!/collectivequeuedrawing) | [Instructions](https://docs.google.com/document/d/1QBOHEHwz2IIdb0_NjC6onlwLA2dnqBXlmb-IBtHML9E/edit?usp=sharing)
 
 *****
 

@@ -3,7 +3,7 @@
 * Timmy, Angela, Iris [ISPY, USPY - VER 2.0](https://ispy-uspy-ver-2.glitch.me) | [Instructions](https://docs.google.com/document/d/12dANXY_iqDK3ZD5Y0-OIqkt31J8Gfi7j305EA5Jj2T8/edit?usp=sharing)
 * David, Sasha, Wanting, [Collective Queue Drawing](https://glitch.com/edit/#!/collectivequeuedrawing) | [Instructions](https://docs.google.com/document/d/1QBOHEHwz2IIdb0_NjC6onlwLA2dnqBXlmb-IBtHML9E/edit?usp=sharing)
 * Echo, John, Lenin, Themis, [Animal Queueing](https://blushing-lacy-lifeboat.glitch.me/) | [Instructions](https://docs.google.com/presentation/d/1H66OAQNsJDp8Rff4f9eLExj-LbFZHdxzDgmO1lyzKu8/edit#slide=id.p)
-* Sam, Maddie, Young [glitch](https://glitch.com/edit/#!/tangible-irradiated-memory) | [instruction](https://docs.google.com/document/d/1qMjeWKbvgYVsgNOHALjxuVRdhhDoAjI_OmTUoSJbRkQ/edit)
+* Sam, Maddie, Young [Pinata](https://glitch.com/edit/#!/tangible-irradiated-memory) | [instruction](https://docs.google.com/document/d/1qMjeWKbvgYVsgNOHALjxuVRdhhDoAjI_OmTUoSJbRkQ/edit)
 
 *****
 

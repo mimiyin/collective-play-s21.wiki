@@ -2,6 +2,7 @@
    * Names, [Sketch on glitch.com](url)
    * Angelo, Sarah, Vivien, Yona, [Composers in Queue](https://glitch.com/edit/#!/composers-in-queue)|[Instructions](https://docs.google.com/document/d/1bmuOHKwqv8XCWIM8Jo76pijPrYLZZfLMEICGdgNt3dM/edit?usp=sharing)
    * Anh, Sara, Shin, Qashka, [Title](https://glitch.com/edit/#!/circle-murders) | [Instructions](https://docs.google.com/document/d/1IMwBctti7YuodHnNpupkDC8JcA_a_ZR5-IKR94QInBw/edit?usp=sharing)
+   * Ahmed, Matthew, lucy, ENTUNG [sentence-battle - Code](https://glitch.com/edit/#!/circle-murders) | [Team1](https://queue-battle-t1.glitch.me/input/) | [Team2](https://queue-battle-t2.glitch.me/input/) | [Instructions] (https://docs.google.com/document/d/1hxKox0IeDfw1MUHa9mZC0tCjwQ5cB2ztGYDtdxI6w-M/edit)
 
 *****
 

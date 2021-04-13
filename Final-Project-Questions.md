@@ -7,7 +7,7 @@ For this Final Project, think expansively about the question of participation. C
 1. Who is leading? Who is following?
 1. How does the way in which you design your invitation help to answer the questions above?
 
-More specifically...
+To get started: 
 
 1. What interactions do you remember from the play-tests this semester?
 2. What questions do you want to investigate further?

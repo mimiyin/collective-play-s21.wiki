@@ -1,5 +1,5 @@
 # Week 11:
-   * Name, [Blog post with instructions for 3 interactions](url)
+   * Names, [1 post per person](url) | [1 post per person](url) | [1 post per person](url) | [1 post per person](url)
 
 *****
 

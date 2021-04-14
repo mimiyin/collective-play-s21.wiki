@@ -1,6 +1,8 @@
 For this Final Project, think expansively about the question of participation. Create a 5-10 minute experience that invites participation. It is up to you how you want to structure the invitation.
 
-1. Who participates and why? 
+This is is like any of the other projects you've done this semester, but instead of starting with the form (collective anarchy, synchronous pairs, forming a line), start with the invitation (aka the instructions) and the following questions.
+
+1. Who will naturally participate, who won't and why? 
 1. Who has agency? Who is responsible?
 1. Does everyone have to agree?
 1. Who is visible? Who is invisible?

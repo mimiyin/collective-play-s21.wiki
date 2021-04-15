@@ -11,5 +11,5 @@ This is is like any of the other projects you've done this semester, but instead
 
 To get started: 
 
-1. What interactions do you remember from the play-tests this semester?
-2. What questions do you want to investigate further?
+1. What interactions do you remember from the play-tests this semester? Why do you think they were so memorable?
+2. What questions do you want to investigate further? Why are they interesting to you?

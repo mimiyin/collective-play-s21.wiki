@@ -3,6 +3,7 @@
    * Timmy, [[Analog Ideas](https://docs.google.com/document/d/13fqn57ejIYJYYxHQVAh09teiPs_9ewXyjzPukGRMLH0/edit?usp=sharing)
 * Wanting, [Analog Ideas Instructions](https://docs.google.com/document/d/1RUQMH6TvRoIayShkurNQXCIbjl1XjxMoP5e9FUqYzqo/edit?usp=sharing)
 * Sasha, [Analog Ideas](https://docs.google.com/document/d/10tJpOf_VGqnLgMnxNhGmnMKAuc76eRhBH3j-AqUUFhI/edit)
+* David, [Analog Idea Instructions](https://wp.nyu.edu/davidaleyva/analog-interaction-ideas/)
 *****
 
 # Week 9: Queuing

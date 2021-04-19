@@ -4,6 +4,7 @@
 * Wanting, [Analog Ideas Instructions](https://docs.google.com/document/d/1RUQMH6TvRoIayShkurNQXCIbjl1XjxMoP5e9FUqYzqo/edit?usp=sharing)
 * Sasha, [Analog Ideas](https://docs.google.com/document/d/10tJpOf_VGqnLgMnxNhGmnMKAuc76eRhBH3j-AqUUFhI/edit)
 * David, [Analog Idea Instructions](https://wp.nyu.edu/davidaleyva/analog-interaction-ideas/)
+* Themis, [Ideas](https://themisgarcia.medium.com/brainstorming-ideas-for-collective-play-d60b2b8c5839)
 *****
 
 # Week 9: Queuing

@@ -1,6 +1,7 @@
 # Week 11:
    * Names, [1 post per person](url) | [1 post per person](url) | [1 post per person](url) | [1 post per person](url)
    * Timmy, [[Analog Ideas](https://docs.google.com/document/d/13fqn57ejIYJYYxHQVAh09teiPs_9ewXyjzPukGRMLH0/edit?usp=sharing)
+* Wanting, [Analog Ideas Instructions](https://docs.google.com/document/d/1RUQMH6TvRoIayShkurNQXCIbjl1XjxMoP5e9FUqYzqo/edit?usp=sharing)
 *****
 
 # Week 9: Queuing

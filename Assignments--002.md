@@ -1,5 +1,6 @@
 # Week 11:
    * Names, [1 post per person](url) | [1 post per person](url) | [1 post per person](url) | [1 post per person](url)
+* John, [Analog Ideas](https://docs.google.com/document/d/1OL7XMEYD5mER-idayeezp_QBqDC8kGG2omNsoJKj7d4/edit?usp=sharing)
 * Maddie, [Analog ideas](https://docs.google.com/document/d/1FCL6UMnLJCzOxsZBgZ_tUnl08E6X8cxN91m8nYiTGco/edit)
 * Timmy, [[Analog Ideas](https://docs.google.com/document/d/13fqn57ejIYJYYxHQVAh09teiPs_9ewXyjzPukGRMLH0/edit?usp=sharing)
 * Wanting, [Analog Ideas Instructions](https://docs.google.com/document/d/1RUQMH6TvRoIayShkurNQXCIbjl1XjxMoP5e9FUqYzqo/edit?usp=sharing)

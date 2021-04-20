@@ -10,6 +10,7 @@
 * Sam [Analog Brainstorm](https://docs.google.com/document/d/1XOgK3eFrAKLwxpmUwetp0TB6vXJUYaJQhqOnbvNSB4Q/edit?usp=sharing)
 * Iris, [Analog Ideas](https://docs.google.com/document/d/1QdoIJgaUMgRqGAq3CR5CrWlW9EzQaI5Q8RoEWa4aZG4/edit?usp=sharing)
 * Echo, [Analog Ideas](https://docs.google.com/document/d/1VWMGFncuvukqlDhq09WNwvNzFP979rSeufpE742j9SA/edit)
+* Young, [Analog Ideas](https://www.notion.so/Analog-Ideas-0a6b31fba1ea4564a013a295e0236043)
 
 *****
 

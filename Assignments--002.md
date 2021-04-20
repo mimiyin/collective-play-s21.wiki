@@ -6,6 +6,8 @@
 * David, [Analog Idea Instructions](https://wp.nyu.edu/davidaleyva/analog-interaction-ideas/)
 * Themis, [Ideas](https://themisgarcia.medium.com/brainstorming-ideas-for-collective-play-d60b2b8c5839)
 * Angela, [Analog Ideas](https://docs.google.com/document/d/108fw2zVEWhUbWeIBXE6i0I4AapHuUsXoXQUmSfKlBRI/edit?usp=sharing)
+* Sam [Analog Brainstorm](https://docs.google.com/document/d/1XOgK3eFrAKLwxpmUwetp0TB6vXJUYaJQhqOnbvNSB4Q/edit?usp=sharing)
+
 *****
 
 # Week 9: Queuing

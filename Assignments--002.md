@@ -7,6 +7,7 @@
 * Themis, [Ideas](https://themisgarcia.medium.com/brainstorming-ideas-for-collective-play-d60b2b8c5839)
 * Angela, [Analog Ideas](https://docs.google.com/document/d/108fw2zVEWhUbWeIBXE6i0I4AapHuUsXoXQUmSfKlBRI/edit?usp=sharing)
 * Sam [Analog Brainstorm](https://docs.google.com/document/d/1XOgK3eFrAKLwxpmUwetp0TB6vXJUYaJQhqOnbvNSB4Q/edit?usp=sharing)
+* Iris, [Analog Ideas](https://docs.google.com/document/d/1QdoIJgaUMgRqGAq3CR5CrWlW9EzQaI5Q8RoEWa4aZG4/edit?usp=sharing)
 
 *****
 

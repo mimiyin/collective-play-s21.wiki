@@ -1,6 +1,6 @@
 # Week 11:
    * Names, [1 post per person](url) | [1 post per person](url) | [1 post per person](url) | [1 post per person](url)
-
+* Ahmed, [Analog Ideas](https://docs.google.com/document/d/1M8gJwfC0GB6gZKPxMwLwcflXrHM7YBSrLUWWymC36tg/edit)
 *****
 
 # Week 9: Queuing Draft

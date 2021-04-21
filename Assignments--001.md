@@ -1,7 +1,7 @@
 # Week 11:
    * Names, [1 post per person](url) | [1 post per person](url) | [1 post per person](url) | [1 post per person](url)
 * Ahmed, [Analog Ideas](https://docs.google.com/document/d/1M8gJwfC0GB6gZKPxMwLwcflXrHM7YBSrLUWWymC36tg/edit)
-* Sara, [Analog interactions](https://docs.google.com/document/d/1v94BPxhqA6E0MT8paIMDqCQy8gENwpyZPbAGM46H-eQ/edit#)
+* Sara, [Analog interactions](https://docs.google.com/document/d/1v94BPxhqA6E0MT8paIMDqCQy8gENwpyZPbAGM46H-eQ/edit#) | Sarah, [Analog Ideas](https://docs.google.com/document/d/1mmKEJanJq70WWOZ7iosajLPqaduTiQk63XROkQth-ag/edit?usp=sharing)
 *****
 
 # Week 9: Queuing Draft

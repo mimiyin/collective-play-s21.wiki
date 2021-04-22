@@ -1,4 +1,4 @@
-# Week 11:,
+# Week 11:
    * Names, [1 post per person](url) | [1 post per person](url) | [1 post per person](url) | [1 post per person](url)
 * Ahmed,[Analog finl project](https://docs.google.com/document/d/1FgogeYen092g7UohFBYJs-NrYE14sWDzTE7YQHEDk48/edit)| Ahmed,[Analog Ideas](https://docs.google.com/document/d/1M8gJwfC0GB6gZKPxMwLwcflXrHM7YBSrLUWWymC36tg/edit)
 * Sara, [Analog interactions](https://docs.google.com/document/d/1v94BPxhqA6E0MT8paIMDqCQy8gENwpyZPbAGM46H-eQ/edit#) | Sarah, [Analog Ideas](https://docs.google.com/document/d/1mmKEJanJq70WWOZ7iosajLPqaduTiQk63XROkQth-ag/edit?usp=sharing)| Lucy, [Analog Ideas](https://docs.google.com/document/d/1JiNDQcchevUN1UT9dkL2fj30Si0ckBmaX1NxysAMZiQ/edit?usp=sharing) | Shin, [Analog Ideas](https://docs.google.com/document/d/1BpmUmygpZMm1q34vbs26X33wLu-wuj9IWUZIa5mc6Gs/edit)

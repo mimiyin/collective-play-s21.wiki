@@ -1,3 +1,8 @@
+# Week 12:
+   * Name(s), [Invitation Text](url) | [What are you trying to learn about people?]() | [Code]() 
+
+*****
+
 # Week 11:
    * Names, [1 post per person](url) | [1 post per person](url) | [1 post per person](url) | [1 post per person](url)
 * Ahmed,[Analog finl project](https://docs.google.com/document/d/1FgogeYen092g7UohFBYJs-NrYE14sWDzTE7YQHEDk48/edit)| Ahmed,[Analog Ideas](https://docs.google.com/document/d/1M8gJwfC0GB6gZKPxMwLwcflXrHM7YBSrLUWWymC36tg/edit)  | ViviEn, [Analog Ideas](https://docs.google.com/document/d/1FlyOT0MvfNI4VssDbUoFeWCAo_PU_xfSiJOdp1Q4k9Q/edit?usp=sharing)

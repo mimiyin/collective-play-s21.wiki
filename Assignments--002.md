@@ -1,6 +1,6 @@
 # Week 12:
    * Name(s), [Invitation Text](url) | [What are you trying to learn about people?]() | [Code]() 
-   * David, Themis, and Young, [Invitation Text](https://docs.google.com/document/d/1HaP6aiqqMWgbIwCY8tOHx7s4BselEUMd_zuaaF3az44/edit?usp=sharing) | [What are you trying to learn about people?](https://docs.google.com/document/d/1H6ZaejGPSoI3hCIhOa6QYXKELyr86k9zEUkFpQuXWVc/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/cp-final-project)
+   * David, Themis, Young, [Invitation Text](https://docs.google.com/document/d/1HaP6aiqqMWgbIwCY8tOHx7s4BselEUMd_zuaaF3az44/edit?usp=sharing) | [What are you trying to learn about people?](https://docs.google.com/document/d/1H6ZaejGPSoI3hCIhOa6QYXKELyr86k9zEUkFpQuXWVc/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/cp-final-project)
 
 *****
 

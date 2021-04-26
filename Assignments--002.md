@@ -1,6 +1,7 @@
 # Week 12:
    * Name(s), [Invitation Text](url) | [What are you trying to learn about people?]() | [Code]() 
    * David, Themis, Young, [Invitation Text](https://docs.google.com/document/d/1HaP6aiqqMWgbIwCY8tOHx7s4BselEUMd_zuaaF3az44/edit?usp=sharing) | [What are you trying to learn about people?](https://docs.google.com/document/d/1H6ZaejGPSoI3hCIhOa6QYXKELyr86k9zEUkFpQuXWVc/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/cp-final-project)
+* Timmy, Jon, [Prisoner Instructions](https://docs.google.com/document/d/1JsLyAocFacf-dz8jY3t51uaYjTg4HSgsltCdowtNsog/edit?usp=sharing) | [Behaviors to Analyze](https://docs.google.com/document/d/1grY7Eui-BYoQmia4hZPDNdOFvMjbyDPuHqfaZmYm8ME/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/cpfinal)
 
 *****
 
@@ -18,6 +19,7 @@
 * Iris, [Analog Ideas](https://docs.google.com/document/d/1QdoIJgaUMgRqGAq3CR5CrWlW9EzQaI5Q8RoEWa4aZG4/edit?usp=sharing)
 * Echo, [Analog Ideas](https://docs.google.com/document/d/1VWMGFncuvukqlDhq09WNwvNzFP979rSeufpE742j9SA/edit)
 * Young, [Analog Ideas](https://www.notion.so/Analog-Ideas-0a6b31fba1ea4564a013a295e0236043)
+
 
 *****
 

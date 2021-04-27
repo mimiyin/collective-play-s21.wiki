@@ -1,6 +1,6 @@
 # Week 12:
    * Name(s), [Invitation Text](url) | [What are you trying to learn about people?]() | [Code]() 
-* Maddie, Lenin, Angela, [what we try to learn about people](https://docs.google.com/document/d/17iKlqY4FyScACdpaD2PEG39cVKYGUFSepZxBmOAZ9AQ/edit?usp=sharing) 
+* Maddie, Lenin, Angela, [Invitation](https://docs.google.com/document/d/1fobsOJ92b4gKwihJN0qnrYx2ydPcbO5AgTKAxINLVdE/edit?usp=sharing) | [what we try to learn about people](https://docs.google.com/document/d/17iKlqY4FyScACdpaD2PEG39cVKYGUFSepZxBmOAZ9AQ/edit?usp=sharing) 
 * David, Themis, Young, [Invitation Text](https://docs.google.com/document/d/1HaP6aiqqMWgbIwCY8tOHx7s4BselEUMd_zuaaF3az44/edit?usp=sharing) | [What are you trying to learn about people?](https://docs.google.com/document/d/1H6ZaejGPSoI3hCIhOa6QYXKELyr86k9zEUkFpQuXWVc/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/cp-final-project)
 * Timmy, Jon, [Prisoner Instructions](https://docs.google.com/document/d/1JsLyAocFacf-dz8jY3t51uaYjTg4HSgsltCdowtNsog/edit?usp=sharing) | [Behaviors to Analyze](https://docs.google.com/document/d/1grY7Eui-BYoQmia4hZPDNdOFvMjbyDPuHqfaZmYm8ME/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/cpfinal)
 * Iris, Wanting, [SpaceX Invitation](https://docs.google.com/document/d/1T1lZVquyhC2kscnuxNOgtxySu9uYQQ6C5Fga37i1tJI/edit?usp=sharing) | [What are you trying to learn about people?](https://docs.google.com/document/d/1YAE8lalFSPvFnrT2RWu93eIlHItsE2HGY40rJQPW9Mw/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/spacexmission)

@@ -1,3 +1,8 @@
+# Final Project
+   * Name(s), [Invitation Text](url) | [Description of Setup]() | [Code]() 
+
+*****
+
 # Week 12:
    * Name(s), [Invitation Text](url) | [What are you trying to learn about people?]() | [Code]() 
 * Maddie, Lenin, Angela, [Invitation](https://docs.google.com/document/d/1fobsOJ92b4gKwihJN0qnrYx2ydPcbO5AgTKAxINLVdE/edit?usp=sharing) | [what we try to learn about people](https://docs.google.com/document/d/17iKlqY4FyScACdpaD2PEG39cVKYGUFSepZxBmOAZ9AQ/edit?usp=sharing) 

@@ -1,6 +1,7 @@
 ## Logistics Questions
+* How many people per interaction?
 * How do you want participants to set up their screens? What are they focusing their attention on?
-* What is the Zoom setup? Gallery v. Speaker, Video, Mute, Rename, Chat, Order of video tiles, Screenshare
+* What is the Zoom setup? Breakout rooms, Gallery v. Speaker, Video, Mute, Rename, Chat, Order of video tiles, Screenshare
 * How do you want participants physically? Seated, Standing, Lying down?
 * How will Mimi see what's going on? Screenshare or she needs to participate?
 

@@ -1,4 +1,4 @@
-## Logistics Questions
+## Set-up Questions
 * How many people per interaction?
 * How do you want participants to set up their screens? What are they focusing their attention on?
 * What is the Zoom setup? Breakout rooms, Gallery v. Speaker, Video, Mute, Rename, Chat, Screenshare

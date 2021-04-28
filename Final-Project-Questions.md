@@ -1,3 +1,11 @@
+## Logistics Questions
+* How do you want participants to set up their screens? What are they focusing their attention on?
+* What is the Zoom setup? Gallery v. Speaker, Video, Mute, Rename, Chat, Order of video tiles, Screenshare
+* How do you want participants physically? Seated, Standing, Lying down?
+* How will Mimi see what's going on? Screenshare or she needs to participate?
+
+*****
+
 For this Final Project, think expansively about the question of participation. Create a 5-10 minute experience that invites participation. It is up to you how you want to structure the invitation.
 
 This is is like any of the other projects you've done this semester, but instead of starting with the form (collective anarchy, synchronous pairs, forming a line), start with the invitation (aka the instructions) and the following questions.

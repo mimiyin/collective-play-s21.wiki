@@ -1,6 +1,6 @@
 # Week 12:
    * Name(s), [Invitation Text](url) | [What are you trying to learn about people?]() | [Code]() 
-* Lucy, Sara(h)s, Shin, [Instructions](https://docs.google.com/presentation/d/1qx_XkfRQkwbp4lJgUnuO7ECa_KqfmohGG3vynYHcUk8/edit?usp=sharing) | What about the people? | [Glitch project](https://glitch.com/edit/#!/marco-polo-final?path=public%2Fhider%2Fsketch.js%3A49%3A18), [Seeker](https://marco-polo-final.glitch.me/seeker/), [Hiders](https://marco-polo-final.glitch.me/hider/)
+* Lucy, Sara(h)s, Shin, [Instructions](https://docs.google.com/presentation/d/1qx_XkfRQkwbp4lJgUnuO7ECa_KqfmohGG3vynYHcUk8/edit?usp=sharing) | [What about the people?](https://docs.google.com/document/d/1r-1LLNLdgnfz1wZTKQdt7ZG9IHh7JaQcxiGPp6_JgfU/edit?usp=sharing) | [Glitch project](https://glitch.com/edit/#!/marco-polo-final?path=public%2Fhider%2Fsketch.js%3A49%3A18), [Seeker](https://marco-polo-final.glitch.me/seeker/), [Hiders](https://marco-polo-final.glitch.me/hider/)
 
 *****
 

@@ -1,7 +1,8 @@
 ## Set-up Questions
 * How many people per interaction?
 * How do you want participants to set up their screens? What are they focusing their attention on?
-* What is the Zoom setup? Breakout rooms, Gallery v. Speaker, Video, Mute, Rename, Chat, Screenshare
+* _Section 001_ What is the physical setup? How much space? Standing, sitting moving around? Giant screen? Speakers? Lighting? Props?
+* _Section 002_ What is the Zoom setup? Breakout rooms, Gallery v. Speaker, Video, Mute, Rename, Chat, Screenshare
 * How do you want participants physically? Seated, Standing, Lying down?
 * How will Mimi see what's going on? Screenshare or she needs to participate?
 

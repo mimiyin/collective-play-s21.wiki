@@ -1,6 +1,6 @@
 # Final Project
    * Name(s), [Invitation Text](url) | [Description of Setup]() | [Code]() 
-   * Angelo, Eamon, Matthew, [Invitation Text] | [Description of Setup](https://docs.google.com/document/d/1M7a4UOVGIHgkir22epMEhtnUG-N8HxjFzG8z26L_ktI/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/not-miro-again)
+   * Angelo, Eamon, Matthew, [Invitation Text](https://docs.google.com/document/d/1kgvleBwZin-dmtIdSGhFBhC0nog1Fa7ei78MPifCwlE/edit?usp=sharing) | [Description of Setup](https://docs.google.com/document/d/1M7a4UOVGIHgkir22epMEhtnUG-N8HxjFzG8z26L_ktI/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/not-miro-again)
 
 *****
 

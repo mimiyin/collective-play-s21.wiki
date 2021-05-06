@@ -1,6 +1,7 @@
 # Final Project
    * Name(s), [Invitation Text](url) | [Description of Setup]() | [Code]() 
    * Angelo, Eamon, Matthew, [Invitation Text](https://docs.google.com/document/d/1kgvleBwZin-dmtIdSGhFBhC0nog1Fa7ei78MPifCwlE/edit?usp=sharing) | [Description of Setup](https://docs.google.com/document/d/1M7a4UOVGIHgkir22epMEhtnUG-N8HxjFzG8z26L_ktI/edit?usp=sharing) | [Code](https://glitch.com/edit/#!/not-miro-again)
+* Lucy, Sara(h)s, Shin, [Invitations](https://docs.google.com/document/d/1r-1LLNLdgnfz1wZTKQdt7ZG9IHh7JaQcxiGPp6_JgfU/edit) | [Description of Setup](https://docs.google.com/document/d/1XVX0tKtgLYg3k0gkwg9c8BIphpHIbPQzE5tGbWbcCLk/edit) | [Project Code](https://glitch.com/edit/#!/marco-polo-final?path=README.md%3A1%3A0), [Seeker](https://marco-polo-final.glitch.me/seeker/), [Team 1](https://marco-polo-final.glitch.me/teamOne/), [Team 2](https://marco-polo-final.glitch.me/teamTwo/), [Team 3](https://marco-polo-final.glitch.me/teamThree/)
 
 *****
 

@@ -81,7 +81,7 @@
 * Ahmed Mostafa, [draw with namespacing](https://glitch.com/edit/#!/w5-mini-namespacing)
 * Sarah Koh, [Dreams Namespaces](https://glitch.com/edit/#!/dreams-thin-manuscript)| [Diagram](https://drive.google.com/file/d/19Itzw3SzN2BfnW3rKjM9fcxMHzQD5RRS/view?usp=sharing)
 * Qashka Rulino, [namespacing](https://glitch.com/edit/#!/q-namespacin)
-* Lucy Liang, [namespacing] (https://glitch.com/edit/#!/conductor-input-output?path=README.md%3A1%3A0)
+* Lucy Liang, [namespacing](https://glitch.com/edit/#!/conductor-input-output?path=README.md%3A1%3A0)
 
 
 

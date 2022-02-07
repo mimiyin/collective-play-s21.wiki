@@ -2,7 +2,9 @@
 
 Put it on glitch.com. We will workshop a first draft in Week 4 and play-test your project in Week 5.
 
-The majority of the interaction should be about the "people in the room." In other words, you don't need to have everything happen through the code. Instead, ask how does adding a layer of communication through devices add a twist to what's already going between people "in the room?"
+### Use Technology Selectively
+   * Minimize the amount of time people are staring at screens. (Unless you want to make that "a thing.")
+   * The majority of the interaction should be about the "people in the room." In other words, you don't need to have everything happen through the code. Instead, ask how does adding a layer of communication through devices add a twist to what's already going between people "in the room?"
 
 ### Deliverables
    * Write a script of the instructions you will give everyone.

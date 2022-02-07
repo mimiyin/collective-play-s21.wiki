@@ -1,4 +1,6 @@
 ### Create an absurd activity for everyone to do together.
+   * Aim for 5 minutes.
+   * It will actually take 10.
 
 ### Deliverables
    * Prompts and verbal instructions.

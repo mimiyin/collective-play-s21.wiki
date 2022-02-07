@@ -1,4 +1,4 @@
-### Create an absurd activity for everyone to do together.
+### Create an absurd activity for everyone to do together that maximizes the number of collisions between people.
    * Aim for 5 minutes.
    * It will actually take 10.
 

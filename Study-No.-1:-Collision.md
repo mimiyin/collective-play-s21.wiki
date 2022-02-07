@@ -7,6 +7,7 @@
    * Arrangement of bodies. (Standing, sitting, distance)
    * Movement of bodies.
    * Arrangement of furniture.
+   * Short description of the activity and how you would like for it to play out.
 
 ### Questions to consider...
    * What encourages / discourages people to do their own thing?

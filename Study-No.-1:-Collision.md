@@ -26,6 +26,9 @@ Not just with the 4 people in the group. But simulate opening up 12 clients, eit
 
 People’s phones will go to sleep. Or they will hit refresh accidentally. Make sure you have a plan for when someone has to reconnect after the interaction has started.
 
+**Given all of the above…**
+Keep the technology as simple as you can...
+
 **Ideas on how to split up the technical work.**
 
    * You can take the lead on figuring out client-server communication.

@@ -12,3 +12,13 @@
       * What encourages / discourages people to work together?
       * What encourages / discourages people to take ownership over somebody else's work?
 
+### Stuff to Consider
+
+**If you’re using the phone sensors, be creative with how participants wear their phones.**
+(Doesn’t necessarily apply to Entangled) Remember that you can have people wear their phones rather than hold them in their hands. For example, phones in pockets means you need to move your whole body. Phones strapped to your chest means you need to lean your torso pretty hard to register tilt.
+
+**Test early and often. **
+Not just with the 4 people in the group. But simulate opening up 12 clients, either on phones or iPads or laptops. 
+
+**Take into account disconnections. **
+People’s phones will go to sleep. Or they will hit refresh accidentally. Make sure you have a plan for when someone has to reconnect after the interaction has started.

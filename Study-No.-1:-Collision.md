@@ -22,3 +22,12 @@ Not just with the 4 people in the group. But simulate opening up 12 clients, eit
 
 **Take into account disconnections.**
 People’s phones will go to sleep. Or they will hit refresh accidentally. Make sure you have a plan for when someone has to reconnect after the interaction has started.
+
+**How to split up the technical work.**
+You can take the lead on figuring out client-server communication.
+
+Multiple yous can go deep on creating several alternatives for the client experience (assuming 1 user, without worrying about sockets).
+
+You can take the lead on calibrating the sensor to find the optimum range of numbers in conjunction with figuring out how best to “wear” the phone.
+
+Whoever is least familiar with the code should take on diagramming it and testing, testing, testing it.

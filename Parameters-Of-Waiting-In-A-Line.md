@@ -1,3 +1,25 @@
+## Basic parameters every project needs to be clear about...
+
+### How will people know it’s their turn?
+1. Participants choose who is next. (How will they let you know who they chose?)
+1. There is a predetermined order.
+1. Act of G-d
+
+### What do people do (input) when it’s their turn? (set output)
+1. Shake or Lean or Turn or Jiggle
+1. Make a sound (set off mic)
+1. Type something
+
+### What is the timing between turns?
+Use the conductor to manually control the timing
+
+
+***
+
+## Additional parameters to play with...
+
+Be clear about which [parameters](https://github.com/mimiyin/collective-play-s21/wiki/Parameters-Of-Waiting-In-A-Line) you're exploring. Look for inspiration from [your lists](https://docs.google.com/spreadsheets/d/1MSiVfW1JjZDaXzVUQoXmE1B8PqbZIVLNzv8lb5lsmiE/edit?usp=sharing).
+
 1. Is the order explicit or does it only emerge when people take their turn?
 1. What determines order?
    * Time (first-come-first-serve)

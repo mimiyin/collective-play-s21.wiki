@@ -11,6 +11,10 @@
 1. Type something
 
 ### What is the timing between turns?
+1. Right away
+1. Random interval
+1. Regular interval
+
 Use the conductor to manually control the timing
 
 
